@@ -108,7 +108,7 @@ export function OutfitDetailPage({ fromSaved = false }: { fromSaved?: boolean })
                 <button
                     type="button"
                     onClick={() => navigate(backPath)}
-                    className="inline-flex items-center gap-1.5 rounded-pill border border-white/10 bg-white/[0.03] px-4 py-2 font-sans text-[0.8125rem] text-obsidian-50 backdrop-blur-xl transition-colors hover:border-white/25 hover:text-white"
+                    className="inline-flex items-center gap-1.5 rounded-pill border border-white/10 bg-panel px-4 py-2 font-sans text-[0.8125rem] text-obsidian-50 backdrop-blur-xl transition-colors hover:border-white/25 hover:text-white"
                 >
                     <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
                     {backLabel}
@@ -169,7 +169,7 @@ export function OutfitDetailPage({ fromSaved = false }: { fromSaved?: boolean })
                 <aside className="flex flex-col gap-4">
                     <section
                         aria-labelledby="outfit-total-heading"
-                        className="rounded-surface border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl shadow-glass"
+                        className="rounded-surface border border-white/10 bg-panel p-5 backdrop-blur-xl shadow-glass"
                     >
                         <h2
                             id="outfit-total-heading"

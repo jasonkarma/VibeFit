@@ -44,7 +44,7 @@ export class ErrorBoundary extends Component<Props, State> {
 
         return (
             <div className="flex min-h-screen items-center justify-center px-6">
-                <div className="w-full max-w-md rounded-surface border border-white/10 bg-white/[0.03] p-8 backdrop-blur-xl">
+                <div className="w-full max-w-md rounded-surface border border-white/10 bg-panel p-8 backdrop-blur-xl">
                     <AlertTriangle className="h-6 w-6 text-fit-tight" aria-hidden="true" />
                     <h1 className="mt-4 font-display text-2xl">Something went sideways</h1>
                     <p className="mt-2 text-sm text-obsidian-400">
@@ -54,7 +54,7 @@ export class ErrorBoundary extends Component<Props, State> {
                     <button
                         type="button"
                         onClick={this.handleReset}
-                        className="mt-6 inline-flex items-center rounded-pill bg-champagne px-5 py-2.5 font-sans text-sm font-semibold text-obsidian transition-colors hover:bg-champagne-200"
+                        className="mt-6 inline-flex items-center rounded-pill bg-champagne px-5 py-2.5 font-sans text-sm font-semibold text-on-accent transition-colors hover:bg-champagne-200"
                     >
                         Start again
                     </button>

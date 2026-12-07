@@ -34,7 +34,7 @@ export function Surface({
             className={cn(
                 'relative rounded-surface border shadow-glass',
                 'backdrop-blur-xl transition-colors duration-200',
-                elevated ? 'bg-white/[0.05] border-white/[0.14]' : 'bg-white/[0.03] border-white/10',
+                elevated ? 'bg-panel-hover border-white/[0.14]' : 'bg-panel border-white/10',
                 selected && 'border-champagne/60 shadow-glow-gold',
                 !bare && 'p-5',
                 className,

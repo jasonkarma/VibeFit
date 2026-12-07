@@ -26,6 +26,10 @@ to silhouette mode there.
 | `/results/:outfitId` | Outfit detail — itemised pricing, shop links, rationale (Sprint 2) |
 | `/results/:outfitId/preview` | Combined-look preview and AR try-on (Sprint 2) |
 
+The moon/sun switch next to **Saved Outfits** switches every route between
+Obsidian dark and warm ivory light. Dark is the default, and the browser
+remembers your choice.
+
 ## Structure
 
 ```

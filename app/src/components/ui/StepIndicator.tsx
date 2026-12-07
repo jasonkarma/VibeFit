@@ -17,7 +17,7 @@ const STEPS = ['Preferences', 'Recommendations'] as const;
 export function StepIndicator({ current, className }: StepIndicatorProps) {
     return (
         <nav aria-label="Progress" className={cn('mb-8', className)}>
-            <ol className="flex items-center gap-3">
+            <ol className="flex flex-wrap items-center gap-2 sm:gap-3">
                 {STEPS.map((label, index) => {
                     const step = (index + 1) as 1 | 2;
                     const isCurrent = step === current;
@@ -25,12 +25,12 @@ export function StepIndicator({ current, className }: StepIndicatorProps) {
 
                     return (
                         <li key={label} className="flex items-center gap-3">
-                            <div className="flex items-center gap-2">
+                            <div className="flex items-center gap-1.5 sm:gap-2">
                                 <span
                                     className={cn(
                                         'flex h-6 w-6 items-center justify-center rounded-full font-data text-[0.6875rem]',
                                         'border transition-colors',
-                                        isCurrent && 'border-champagne bg-champagne text-obsidian',
+                                        isCurrent && 'border-champagne bg-champagne text-on-accent',
                                         isDone && 'border-champagne/50 bg-champagne/15 text-champagne',
                                         !isCurrent && !isDone && 'border-white/15 text-obsidian-500',
                                     )}
@@ -41,7 +41,7 @@ export function StepIndicator({ current, className }: StepIndicatorProps) {
                                 <span
                                     aria-current={isCurrent ? 'step' : undefined}
                                     className={cn(
-                                        'text-[0.8125rem] uppercase tracking-[0.08em]',
+                                        'text-[0.6875rem] uppercase tracking-[0.08em] sm:text-[0.8125rem]',
                                         isCurrent ? 'text-white' : 'text-obsidian-500',
                                     )}
                                 >
@@ -52,7 +52,7 @@ export function StepIndicator({ current, className }: StepIndicatorProps) {
                             {index < STEPS.length - 1 && (
                                 <span
                                     className={cn(
-                                        'h-px w-8',
+                                        'hidden h-px w-8 sm:block',
                                         isDone ? 'bg-champagne/50' : 'bg-white/10',
                                     )}
                                     aria-hidden="true"

@@ -32,7 +32,7 @@ export function RationalePanel({ entry }: RationalePanelProps) {
     return (
         <section
             aria-labelledby="outfit-rationale-heading"
-            className="rounded-surface border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl shadow-glass"
+            className="rounded-surface border border-white/10 bg-panel p-5 backdrop-blur-xl shadow-glass"
         >
             <div className="flex flex-wrap items-center justify-between gap-3">
                 <h2

@@ -59,7 +59,7 @@ export function GarmentSwitcher({
                                     'font-sans text-[0.8125rem] transition-colors',
                                     selected
                                         ? 'border-champagne/60 bg-champagne/15 text-white'
-                                        : 'border-white/10 bg-white/[0.03] text-obsidian-400 hover:border-white/25 hover:text-white',
+                                        : 'border-white/10 bg-panel text-obsidian-400 hover:border-white/25 hover:text-white',
                                 )}
                             >
                                 <span className="min-w-0">

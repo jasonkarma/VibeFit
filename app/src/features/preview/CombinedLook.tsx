@@ -74,7 +74,7 @@ export function CombinedLook({ entry }: CombinedLookProps) {
                 {/* Composition column */}
                 <motion.div
                     variants={card}
-                    className="relative overflow-hidden rounded-surface border border-white/10 bg-white/[0.03] p-4 backdrop-blur-xl shadow-glass"
+                    className="relative overflow-hidden rounded-surface border border-white/10 bg-panel p-4 backdrop-blur-xl shadow-glass"
                 >
                     <div className="relative mx-auto flex max-w-xs flex-col gap-3">
                         {/* Layer sits behind the top, offset to suggest a worn garment */}

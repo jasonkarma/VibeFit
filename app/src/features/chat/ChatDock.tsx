@@ -204,7 +204,7 @@ export function ChatDock({
                             type="button"
                             disabled={pending}
                             onClick={() => void submit(suggestion)}
-                            className="rounded-pill border border-white/10 bg-white/[0.03] px-2.5 py-1 text-[0.6875rem] text-obsidian-400 backdrop-blur-xl transition-colors hover:border-champagne/40 hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
+                            className="rounded-pill border border-white/10 bg-panel px-2.5 py-1 text-[0.6875rem] text-obsidian-400 backdrop-blur-xl transition-colors hover:border-champagne/40 hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
                         >
                             {suggestion}
                         </button>
@@ -221,13 +221,9 @@ export function ChatDock({
                 >
                     <div
                         className={cn(
-                            'absolute -inset-px rounded-surface opacity-0 transition-opacity duration-300',
+                            'absolute -inset-px rounded-surface bg-gradient-to-br from-champagne/50 via-violet/50 to-champagne/50 opacity-0 transition-opacity duration-300',
                             focused && 'opacity-100',
                         )}
-                        style={{
-                            background:
-                                'linear-gradient(120deg, rgba(229,193,88,0.5), rgba(168,85,247,0.5), rgba(229,193,88,0.5))',
-                        }}
                         aria-hidden="true"
                     />
 
@@ -265,7 +261,7 @@ export function ChatDock({
                             type="submit"
                             disabled={!value.trim() || pending}
                             aria-label="Send message"
-                            className="shrink-0 rounded-full bg-champagne p-1.5 text-obsidian transition-colors hover:bg-champagne-200 disabled:cursor-not-allowed disabled:bg-white/10 disabled:text-obsidian-500"
+                            className="shrink-0 rounded-full bg-champagne p-1.5 text-on-accent transition-colors hover:bg-champagne-200 disabled:cursor-not-allowed disabled:bg-white/10 disabled:text-obsidian-500"
                         >
                             {pending ? (
                                 <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
@@ -313,7 +309,7 @@ export function EngineBadge({ status }: { status: AiStatus }) {
                 'inline-flex items-center gap-1.5 rounded-pill border px-2 py-0.5 font-data text-[0.5625rem] uppercase tracking-[0.1em]',
                 isLive
                     ? 'border-violet/40 bg-violet/10 text-violet'
-                    : 'border-white/10 bg-white/[0.03] text-obsidian-500',
+                    : 'border-white/10 bg-panel text-obsidian-500',
             )}
         >
             <Icon className="h-2.5 w-2.5" aria-hidden="true" />

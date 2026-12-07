@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { budgetTierFor, contrastRatio, palette } from '../tokens';
+import { budgetTierFor, contrastRatio, palette, themePalettes, themeSurfaces } from '../tokens';
 
 /**
  * Contrast guard for the colour combinations the UI actually ships.
@@ -26,6 +26,25 @@ describe('shipped colour combinations stay readable', () => {
         // Auxiliary labels only; documented so nobody promotes it to body copy.
         expect(contrastRatio(palette.textTertiary, palette.obsidian)).toBeLessThan(4.5);
         expect(contrastRatio(palette.textTertiary, palette.obsidian)).toBeGreaterThan(3);
+    });
+});
+
+describe('light palette contrast', () => {
+    const light = themePalettes.light;
+
+    it.each([
+        'foreground', 'textPrimary', 'textSecondary', 'textTertiary',
+        'champagne', 'violet', 'comfortable', 'tight', 'over',
+    ] as const)('%s is readable on both the ivory canvas and raised panels', (role) => {
+        for (const background of [light.obsidian, themeSurfaces.light.panel]) {
+            expect(contrastRatio(light[role], background)).toBeGreaterThanOrEqual(4.5);
+        }
+    });
+
+    it('keeps the primary button label readable at rest and on hover', () => {
+        for (const fill of [light.champagne, light.champagneSoft]) {
+            expect(contrastRatio(light.onAccent, fill)).toBeGreaterThanOrEqual(4.5);
+        }
     });
 });
 

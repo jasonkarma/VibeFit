@@ -79,7 +79,7 @@ export function ConsentCard({ onAllow, onSilhouette, busy = false }: ConsentCard
                     disabled={busy}
                     className={cn(
                         'inline-flex items-center gap-1.5 rounded-pill px-4 py-2.5',
-                        'bg-champagne font-sans text-[0.8125rem] font-semibold text-obsidian',
+                        'bg-champagne font-sans text-[0.8125rem] font-semibold text-on-accent',
                         'transition-colors hover:bg-champagne-200',
                         'disabled:cursor-not-allowed disabled:opacity-60',
                     )}

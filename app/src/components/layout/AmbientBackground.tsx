@@ -14,18 +14,18 @@ export function AmbientBackground() {
             <div className="absolute inset-0 bg-obsidian" />
             <div
                 className="absolute -left-[10%] -top-[20%] h-[70vh] w-[70vw] rounded-full blur-[120px]"
-                style={{ background: 'rgba(212, 175, 55, 0.08)' }}
+                style={{ background: 'var(--surface-meshGold)' }}
             />
             <div
                 className="absolute -right-[5%] top-[5%] h-[55vh] w-[55vw] rounded-full blur-[120px]"
-                style={{ background: 'rgba(139, 92, 246, 0.07)' }}
+                style={{ background: 'var(--surface-meshViolet)' }}
             />
-            {/* Faint vertical grain keeps the large dark areas from looking flat. */}
+            {/* Faint grain keeps large areas from looking flat. */}
             <div
-                className="absolute inset-0 opacity-[0.035]"
+                className="absolute inset-0 opacity-[var(--surface-grainOpacity)]"
                 style={{
                     backgroundImage:
-                        'repeating-linear-gradient(0deg, #ffffff 0px, #ffffff 1px, transparent 1px, transparent 3px)',
+                        'repeating-linear-gradient(0deg, rgb(var(--color-foreground)) 0px 1px, transparent 1px 3px)',
                 }}
             />
         </div>

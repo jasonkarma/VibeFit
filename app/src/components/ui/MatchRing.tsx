@@ -1,5 +1,4 @@
 import { cn } from '@/lib/cn';
-import { palette } from '@/styles/tokens';
 
 interface MatchRingProps {
     /** 0–100. */
@@ -35,7 +34,7 @@ export function MatchRing({ value, size = 52, label = 'match', className }: Matc
                     cy={size / 2}
                     r={radius}
                     fill="none"
-                    stroke="rgba(255,255,255,0.10)"
+                    className="stroke-white/10"
                     strokeWidth={stroke}
                 />
                 <circle
@@ -43,7 +42,7 @@ export function MatchRing({ value, size = 52, label = 'match', className }: Matc
                     cy={size / 2}
                     r={radius}
                     fill="none"
-                    stroke={palette.champagne}
+                    className="stroke-champagne"
                     strokeWidth={stroke}
                     strokeLinecap="round"
                     strokeDasharray={`${dash} ${circumference}`}

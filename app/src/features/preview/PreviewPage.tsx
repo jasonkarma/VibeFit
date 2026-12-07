@@ -103,7 +103,7 @@ export function PreviewPage({ fromSaved = false }: { fromSaved?: boolean }) {
                     <button
                         type="button"
                         onClick={() => navigate(detailPath)}
-                        className="inline-flex items-center gap-1.5 rounded-pill border border-white/10 bg-white/[0.03] px-4 py-2 font-sans text-[0.8125rem] text-obsidian-50 backdrop-blur-xl transition-colors hover:border-white/25 hover:text-white"
+                        className="inline-flex items-center gap-1.5 rounded-pill border border-white/10 bg-panel px-4 py-2 font-sans text-[0.8125rem] text-obsidian-50 backdrop-blur-xl transition-colors hover:border-white/25 hover:text-white"
                     >
                         <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
                         Close preview
@@ -123,7 +123,7 @@ export function PreviewPage({ fromSaved = false }: { fromSaved?: boolean }) {
                 <div
                     role="tablist"
                     aria-label="Preview mode"
-                    className="mb-5 flex gap-1 rounded-pill border border-white/10 bg-white/[0.03] p-1 backdrop-blur-xl"
+                    className="mb-5 flex gap-1 rounded-pill border border-white/10 bg-panel p-1 backdrop-blur-xl"
                 >
                     {TABS.map((definition) => {
                         const isActive = activeTab === definition.id;
@@ -146,7 +146,7 @@ export function PreviewPage({ fromSaved = false }: { fromSaved?: boolean }) {
                                 }
                                 className={cn(
                                     'relative flex-1 rounded-pill px-4 py-2 font-sans text-[0.8125rem] transition-colors',
-                                    isActive ? 'text-obsidian' : 'text-obsidian-400 hover:text-white',
+                                    isActive ? 'text-on-accent' : 'text-obsidian-400 hover:text-white',
                                     isDisabled && 'cursor-not-allowed opacity-40 hover:text-obsidian-400',
                                 )}
                             >
@@ -180,7 +180,7 @@ export function PreviewPage({ fromSaved = false }: { fromSaved?: boolean }) {
 
                 {/* AC 10.7 — present in both tabs, outside the panels */}
                 <footer
-                    className="mt-8 flex items-start gap-2 rounded-surface border border-white/10 bg-white/[0.03] p-4"
+                    className="mt-8 flex items-start gap-2 rounded-surface border border-white/10 bg-panel p-4"
                     data-testid="fit-disclaimer"
                 >
                     <Info

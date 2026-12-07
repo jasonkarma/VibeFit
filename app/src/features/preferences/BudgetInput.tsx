@@ -64,7 +64,7 @@ export function BudgetInput({ value, parsedAmount, error, onChange, onBlur }: Bu
 
                 <div
                     className={cn(
-                        'flex items-center gap-2 rounded-tile border bg-white/[0.03] px-4 py-3',
+                        'flex items-center gap-2 rounded-tile border bg-panel px-4 py-3',
                         'backdrop-blur-xl transition-colors',
                         showError
                             ? 'border-fit-over/60'

@@ -1,35 +1,56 @@
 import type { Config } from 'tailwindcss';
+import plugin from 'tailwindcss/plugin';
+import { hexToRgb, themePalettes, themeSurfaces, type ColorTheme } from './src/styles/tokens';
 
-/**
- * Tailwind theme mirrors `src/styles/tokens.ts`. Keep them in sync: any palette
- * change belongs in the token file, and this config re-exports it as utilities.
- */
+type PaletteRole = keyof typeof themePalettes.dark;
+const color = (role: PaletteRole) => `rgb(var(--color-${role}) / <alpha-value>)`;
+
+function themeVariables(theme: ColorTheme) {
+    return {
+        colorScheme: theme,
+        ...Object.fromEntries(
+            Object.entries(themePalettes[theme]).map(([role, hex]) => [
+                `--color-${role}`, hexToRgb(hex).join(' '),
+            ]),
+        ),
+        ...Object.fromEntries(
+            Object.entries(themeSurfaces[theme]).map(([role, value]) => [`--surface-${role}`, String(value)]),
+        ),
+    };
+}
+
 export default {
     content: ['./index.html', './src/**/*.{ts,tsx}'],
     theme: {
         extend: {
             colors: {
+                // Legacy white/obsidian utilities represent UI foreground/canvas.
+                // Product photography and camera pixels are not themed.
+                white: color('foreground'),
                 obsidian: {
-                    DEFAULT: '#09090B',
-                    50: '#FAFAFA',
-                    400: '#A1A1AA',
-                    500: '#71717A',
+                    DEFAULT: color('obsidian'),
+                    50: color('textPrimary'),
+                    400: color('textSecondary'),
+                    500: color('textTertiary'),
                 },
                 champagne: {
-                    DEFAULT: '#E5C158',
-                    100: '#F7EBC0',
-                    200: '#EFDC97',
-                    300: '#E5C158',
-                    400: '#C9A63F',
-                    500: '#A8882E',
+                    DEFAULT: color('champagne'),
+                    100: color('champagnePale'),
+                    200: color('champagneSoft'),
+                    300: color('champagne'),
+                    400: color('champagneDeep'),
+                    500: color('champagneShade'),
                 },
+                'on-accent': color('onAccent'),
+                panel: { DEFAULT: 'var(--surface-panel)', hover: 'var(--surface-panelHover)' },
                 violet: {
-                    accent: '#A855F7',
+                    DEFAULT: color('violet'),
+                    accent: color('violet'),
                 },
                 fit: {
-                    comfortable: '#34D399',
-                    tight: '#FBBF24',
-                    over: '#FB7185',
+                    comfortable: color('comfortable'),
+                    tight: color('tight'),
+                    over: color('over'),
                 },
             },
             fontFamily: {
@@ -37,17 +58,11 @@ export default {
                 sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
                 mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
             },
-            backgroundImage: {
-                meshChampagne:
-                    'radial-gradient(ellipse 60% 50% at 15% 0%, rgba(212,175,55,0.08), transparent 70%)',
-                meshViolet:
-                    'radial-gradient(ellipse 55% 45% at 85% 8%, rgba(139,92,246,0.07), transparent 70%)',
-            },
             boxShadow: {
-                glass: '0 1px 0 rgba(255,255,255,0.06) inset',
-                'glass-lg': '0 1px 0 rgba(255,255,255,0.08) inset, 0 24px 60px -24px rgba(0,0,0,0.8)',
-                'glow-gold': '0 0 0 1px rgba(229,193,88,0.35), 0 0 32px -8px rgba(229,193,88,0.35)',
-                'glow-violet': '0 0 0 1px rgba(168,85,247,0.35), 0 0 32px -8px rgba(168,85,247,0.45)',
+                glass: '0 1px 0 var(--surface-glassEdge) inset',
+                'glass-lg': '0 1px 0 var(--surface-glassEdge) inset, 0 24px 60px -24px var(--surface-elevationShadow)',
+                'glow-gold': '0 0 0 1px rgb(var(--color-champagne) / var(--surface-accentGlow)), 0 0 32px -8px rgb(var(--color-champagne) / var(--surface-accentGlow))',
+                'glow-violet': '0 0 0 1px rgb(var(--color-violet) / var(--surface-accentGlow)), 0 0 32px -8px rgb(var(--color-violet) / var(--surface-accentGlow))',
             },
             borderRadius: {
                 surface: '1rem',
@@ -58,5 +73,10 @@ export default {
             },
         },
     },
-    plugins: [],
+    plugins: [
+        plugin(({ addBase }) => addBase({
+            ':root': themeVariables('dark'),
+            ':root[data-theme="light"]': themeVariables('light'),
+        })),
+    ],
 } satisfies Config;

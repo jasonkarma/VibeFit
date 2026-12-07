@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8" />
@@ -7,6 +7,16 @@
     <meta name="description"
         content="VibeFit — AI styling and virtual try-on. Find an outfit for the occasion, dress code, style, and budget." />
     <meta name="theme-color" content="#09090B" />
+    <script>
+        // Read the same key as ThemeToggle before the app or its styles paint.
+        try {
+            if (localStorage.getItem('vibefit:color-theme') === 'light') {
+                document.documentElement.dataset.theme = 'light';
+            }
+        } catch {
+            // Keep the default if the browser blocks local storage.
+        }
+    </script>
     <title>VibeFit — Styled for the occasion</title>
 
     <!--

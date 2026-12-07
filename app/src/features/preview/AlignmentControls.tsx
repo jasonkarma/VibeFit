@@ -51,7 +51,7 @@ export function AlignmentControls({ value, initialAlignment = DEFAULT_OVERLAY_TR
         <section
             aria-labelledby="alignment-heading"
             className={cn(
-                'rounded-surface border border-white/10 bg-white/[0.03] p-5 backdrop-blur-xl shadow-glass',
+                'rounded-surface border border-white/10 bg-panel p-5 backdrop-blur-xl shadow-glass',
                 className,
             )}
         >

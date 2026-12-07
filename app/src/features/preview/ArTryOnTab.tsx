@@ -221,11 +221,11 @@ export function ArTryOnTab({ items }: ArTryOnTabProps) {
                                     data-testid="tracking-status"
                                     data-tracking-status={tracking.status}
                                     className={cn(
-                                        'absolute right-2 top-2 inline-flex items-center gap-1 rounded-pill border px-2 py-0.5',
+                                        'absolute right-2 top-2 z-10 inline-flex items-center gap-1 rounded-pill border bg-obsidian/90 px-2 py-0.5',
                                         'font-data text-[0.5rem] uppercase tracking-[0.1em] backdrop-blur-md',
                                         tracking.autoFollowing
-                                            ? 'border-fit-comfortable/45 bg-fit-comfortable/15 text-fit-comfortable'
-                                            : 'border-white/20 bg-obsidian/70 text-obsidian-400',
+                                            ? 'border-fit-comfortable/45 text-fit-comfortable'
+                                            : 'border-white/20 text-obsidian-400',
                                     )}
                                 >
                                     <ScanFace className="h-2.5 w-2.5" aria-hidden="true" />
@@ -259,7 +259,7 @@ export function ArTryOnTab({ items }: ArTryOnTabProps) {
                                 />
                             )}
 
-                            <span className="absolute left-2 top-2 rounded-pill border border-champagne/35 bg-obsidian/80 px-2 py-0.5 font-data text-[0.5625rem] uppercase tracking-[0.12em] text-champagne/90 backdrop-blur-md">
+                            <span className="absolute left-2 top-2 rounded-pill border border-champagne/35 bg-obsidian/90 px-2 py-0.5 font-data text-[0.5625rem] uppercase tracking-[0.12em] text-champagne backdrop-blur-md">
                                 {photoOverlay ? '2D product photo' : overlay ? 'Illustrative Prototype' : 'Overlay unavailable'}
                             </span>
 
@@ -339,7 +339,7 @@ export function ArTryOnTab({ items }: ArTryOnTabProps) {
                     {showCamera && (
                         <section
                             aria-labelledby="tracking-heading"
-                            className="rounded-surface border border-white/10 bg-white/[0.03] p-4 backdrop-blur-xl"
+                            className="rounded-surface border border-white/10 bg-panel p-4 backdrop-blur-xl"
                         >
                             <div className="flex flex-wrap items-center justify-between gap-3">
                                 <div className="min-w-0">
@@ -427,7 +427,7 @@ export function ArTryOnTab({ items }: ArTryOnTabProps) {
 function SilhouetteStage() {
     return (
         <div
-            className="flex h-full w-full items-center justify-center bg-[radial-gradient(ellipse_at_50%_20%,rgba(229,193,88,0.08),transparent_65%)]"
+            className="flex h-full w-full items-center justify-center bg-[radial-gradient(ellipse_at_50%_20%,var(--surface-meshGold),transparent_65%)]"
             data-testid="ar-silhouette"
         >
             <svg
@@ -441,29 +441,27 @@ function SilhouetteStage() {
                     cx="120"
                     cy="62"
                     r="30"
-                    stroke="rgba(255,255,255,0.22)"
+                    className="fill-white/[0.03] stroke-white/25"
                     strokeWidth="2"
-                    fill="rgba(255,255,255,0.03)"
                 />
                 {/* Neck and torso */}
                 <path
                     d="M104 92 L104 106 C74 116 58 136 54 168 L48 236 C47 246 54 252 62 252 L178 252 C186 252 193 246 192 236 L186 168 C182 136 166 116 136 106 L136 92"
-                    stroke="rgba(255,255,255,0.22)"
+                    className="fill-white/[0.03] stroke-white/25"
                     strokeWidth="2"
                     strokeLinejoin="round"
-                    fill="rgba(255,255,255,0.03)"
                 />
                 {/* Legs */}
                 <path
                     d="M92 252 L88 312 M148 252 L152 312"
-                    stroke="rgba(255,255,255,0.18)"
+                    className="stroke-white/20"
                     strokeWidth="2"
                     strokeLinecap="round"
                 />
                 {/* Shoulder reference line so the user can judge placement */}
                 <path
                     d="M76 122 L164 122"
-                    stroke="rgba(229,193,88,0.28)"
+                    className="stroke-champagne/30"
                     strokeWidth="1.5"
                     strokeDasharray="4 6"
                 />
@@ -471,7 +469,7 @@ function SilhouetteStage() {
                     x="120"
                     y="298"
                     textAnchor="middle"
-                    fill="rgba(255,255,255,0.28)"
+                    className="fill-obsidian-500"
                     fontFamily="ui-monospace, monospace"
                     fontSize="9"
                     letterSpacing="1.5"

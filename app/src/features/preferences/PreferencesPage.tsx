@@ -184,7 +184,7 @@ export function PreferencesPage() {
                 <button
                     type="button"
                     onClick={handleGenerate}
-                    className="group inline-flex items-center gap-2 rounded-pill bg-champagne px-6 py-3 font-sans text-sm font-semibold text-obsidian shadow-glow-gold transition-colors hover:bg-champagne-200"
+                    className="group inline-flex items-center gap-2 rounded-pill bg-champagne px-6 py-3 font-sans text-sm font-semibold text-on-accent shadow-glow-gold transition-colors hover:bg-champagne-200"
                 >
                     Generate outfits
                     <ArrowRight

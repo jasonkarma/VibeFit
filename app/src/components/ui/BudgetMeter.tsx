@@ -1,6 +1,5 @@
 import { cn } from '@/lib/cn';
 import { formatUsd } from '@/lib/format';
-import { palette } from '@/styles/tokens';
 
 interface BudgetMeterProps {
     total: number;
@@ -27,10 +26,10 @@ function fitFor(total: number, budget: number): Fit {
     return 'comfortable';
 }
 
-const FIT_COLOR: Record<Fit, string> = {
-    comfortable: palette.comfortable,
-    tight: palette.tight,
-    over: palette.over,
+const FIT_BAR: Record<Fit, string> = {
+    comfortable: 'bg-fit-comfortable',
+    tight: 'bg-fit-tight',
+    over: 'bg-fit-over',
 };
 
 const FIT_TEXT: Record<Fit, string> = {
@@ -81,8 +80,8 @@ export function BudgetMeter({
                     }`}
             >
                 <div
-                    className="h-full rounded-pill transition-[width] duration-300"
-                    style={{ width: `${percent}%`, background: FIT_COLOR[fit] }}
+                    className={cn('h-full rounded-pill transition-[width] duration-300', FIT_BAR[fit])}
+                    style={{ width: `${percent}%` }}
                 />
             </div>
 

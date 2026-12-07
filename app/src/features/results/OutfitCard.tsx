@@ -53,9 +53,9 @@ export function OutfitCard({
             <article
                 className={cn(
                     'group relative flex h-full w-full flex-col overflow-hidden rounded-surface',
-                    'border border-white/10 bg-white/[0.03] backdrop-blur-xl shadow-glass',
+                    'border border-white/10 bg-panel backdrop-blur-xl shadow-glass',
                     'transition-all duration-300',
-                    'hover:border-white/20 hover:bg-white/[0.05]',
+                    'hover:border-white/20 hover:bg-panel-hover',
                     'focus-within:border-champagne/60',
                 )}
                 aria-label={outfit.name}

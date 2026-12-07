@@ -59,7 +59,7 @@ export function EmptyState({
                             <button
                                 type="button"
                                 onClick={() => onApplyRelax(option.patch)}
-                                className="group flex h-full w-full flex-col items-start rounded-tile border border-white/10 bg-white/[0.03] p-4 text-left backdrop-blur-xl transition-colors hover:border-champagne/50 hover:bg-white/[0.06]"
+                                className="group flex h-full w-full flex-col items-start rounded-tile border border-white/10 bg-panel p-4 text-left backdrop-blur-xl transition-colors hover:border-champagne/50 hover:bg-white/[0.06]"
                             >
                                 <span className="flex w-full items-start justify-between gap-2">
                                     <span className="text-sm font-medium text-white">{option.label}</span>

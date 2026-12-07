@@ -1,45 +1,70 @@
 /**
- * Design tokens — "Editorial Obsidian & Champagne".
- *
- * Single source of truth for colour and type. Feature components must not
- * hardcode hex values; they use Tailwind utilities generated from the same
- * palette in `tailwind.config.ts`, or import from this file for inline SVG
- * and canvas work.
+ * Editorial Obsidian & Champagne. Tailwind binds these roles to CSS variables
+ * so the whole app can switch palettes without changing its components.
  */
 
 export const palette = {
-    /** Base canvas. Deliberately not pure black. */
     obsidian: '#09090B',
-    obsidianElevated: '#111113',
-
-    /** Ambient mesh glows, drawn as static CSS gradients behind all content. */
-    meshChampagne: 'rgba(212, 175, 55, 0.08)',
-    meshViolet: 'rgba(139, 92, 246, 0.07)',
-
-    /** Primary accent: actions, selected states, active borders, match ring. */
+    foreground: '#FFFFFF',
     champagne: '#E5C158',
     champagneSoft: '#EFDC97',
     champagneDeep: '#C9A63F',
-
-    /** AI accent: assistant badges, sparkles, chat dock focus glow. */
+    champagnePale: '#F7EBC0',
+    champagneShade: '#A8882E',
+    onAccent: '#09090B',
     violet: '#A855F7',
-
-    /** Semantic budget-fit signalling. */
     comfortable: '#34D399',
     tight: '#FBBF24',
     over: '#FB7185',
-
-    /** Text ramp. */
     textPrimary: '#FAFAFA',
     textSecondary: '#A1A1AA',
     textTertiary: '#71717A',
 } as const;
 
-export const surfaces = {
-    /** Base glass surface: white at 3% over obsidian, blurred, hairline border. */
-    base: 'bg-white/[0.03] backdrop-blur-xl border border-white/10',
-    /** Elevated glass for hover and open states. */
-    elevated: 'bg-white/[0.05] backdrop-blur-xl border border-white/[0.14]',
+export const themePalettes = {
+    dark: palette,
+    light: {
+        obsidian: '#F6F1E8',
+        foreground: '#241E1B',
+        champagne: '#745018',
+        champagneSoft: '#674512',
+        champagneDeep: '#805A20',
+        champagnePale: '#62400D',
+        champagneShade: '#684713',
+        onAccent: '#FFFCF4',
+        violet: '#63269B',
+        comfortable: '#11664A',
+        tight: '#85520C',
+        over: '#A82948',
+        textPrimary: '#2D241F',
+        textSecondary: '#574B43',
+        textTertiary: '#695D55',
+    },
+} as const satisfies Record<string, Record<keyof typeof palette, string>>;
+
+export type ColorTheme = keyof typeof themePalettes;
+
+export const themeSurfaces = {
+    dark: {
+        panel: 'rgb(255 255 255 / 0.03)',
+        panelHover: 'rgb(255 255 255 / 0.05)',
+        meshGold: 'rgb(212 175 55 / 0.08)',
+        meshViolet: 'rgb(139 92 246 / 0.07)',
+        glassEdge: 'rgb(255 255 255 / 0.06)',
+        elevationShadow: 'rgb(0 0 0 / 0.8)',
+        accentGlow: 0.35,
+        grainOpacity: 0.035,
+    },
+    light: {
+        panel: '#FFFCF7',
+        panelHover: '#FFFEFB',
+        meshGold: 'rgb(208 164 91 / 0.15)',
+        meshViolet: 'rgb(177 149 207 / 0.16)',
+        glassEdge: 'rgb(255 255 255 / 0.7)',
+        elevationShadow: 'rgb(79 61 41 / 0.23)',
+        accentGlow: 0.19,
+        grainOpacity: 0.018,
+    },
 } as const;
 
 export const typeScale = {

@@ -52,13 +52,13 @@ export function SavedOutfitsPage() {
                     ))}
                 </motion.ul>
             ) : (
-                <section className="mx-auto max-w-lg rounded-surface border border-white/10 bg-white/[0.03] px-6 py-12 text-center sm:px-10">
+                <section className="mx-auto max-w-lg rounded-surface border border-white/10 bg-panel px-6 py-12 text-center sm:px-10">
                     <Heart className="mx-auto h-6 w-6 text-champagne" aria-hidden="true" />
                     <h2 className="mt-4 font-display text-2xl text-white">No saved outfits yet</h2>
                     <p className="mt-2 text-sm text-obsidian-400">Save an outfit from your recommendations to find it here.</p>
                     <Link
                         to={hasRecommendations ? '/results' : '/preferences'}
-                        className="mt-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-pill bg-champagne px-4 text-sm font-semibold text-obsidian hover:bg-champagne-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne"
+                        className="mt-6 inline-flex min-h-11 items-center justify-center gap-2 rounded-pill bg-champagne px-4 text-sm font-semibold text-on-accent hover:bg-champagne-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne"
                     >
                         {hasRecommendations ? 'View recommendations' : 'Find outfits'}
                         <ArrowRight className="h-4 w-4" aria-hidden="true" />

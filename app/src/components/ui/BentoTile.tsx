@@ -36,8 +36,8 @@ export function BentoTile({
             aria-pressed={selected}
             className={cn(
                 'relative w-full rounded-tile border p-5 text-left',
-                'bg-white/[0.03] backdrop-blur-xl transition-colors duration-200',
-                'hover:bg-white/[0.05] hover:border-white/[0.18]',
+                'bg-panel backdrop-blur-xl transition-colors duration-200',
+                'hover:bg-panel-hover hover:border-white/[0.18]',
                 selected ? 'border-champagne/70' : 'border-white/10',
                 fullHeight && 'h-full',
                 className,

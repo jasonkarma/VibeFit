@@ -26,7 +26,7 @@ export function SaveOutfitButton({
                 'transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-champagne',
                 saved
                     ? 'border-champagne/45 bg-champagne/10 text-champagne hover:bg-champagne/20'
-                    : 'border-white/15 bg-white/[0.03] text-obsidian-50 hover:border-champagne/45 hover:text-champagne',
+                    : 'border-white/15 bg-panel text-obsidian-50 hover:border-champagne/45 hover:text-champagne',
                 className,
             )}
         >

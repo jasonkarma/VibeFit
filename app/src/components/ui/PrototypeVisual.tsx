@@ -71,15 +71,13 @@ export function PrototypeVisual({
  * photography.
  */
 function SlotGlyph({ slot, accent, label }: { slot: Slot; accent?: string; label: string }) {
-    const stroke = accent ?? 'rgba(229,193,88,0.55)';
-
     return (
         <div className="flex h-full w-full flex-col items-center justify-center gap-2 px-3 py-4">
             <svg
                 viewBox="0 0 64 64"
-                className="h-14 w-14"
+                className={cn('h-14 w-14', !accent && 'stroke-champagne/60')}
                 fill="none"
-                stroke={stroke}
+                stroke={accent}
                 strokeWidth={1.6}
                 strokeLinecap="round"
                 strokeLinejoin="round"

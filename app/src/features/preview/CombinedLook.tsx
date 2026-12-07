@@ -31,7 +31,7 @@ export function CombinedLook({ entry }: CombinedLookProps) {
      * Typed as `Slot[]` so an unknown slot would be a compile error rather than an
      * `indexOf` returning -1 and silently sorting to the front.
      */
-    const WEAR_ORDER: Slot[] = ['layer', 'top', 'bottom', 'shoes', 'accessory'];
+    const WEAR_ORDER: Slot[] = ['layer', 'dress', 'top', 'bottom', 'shoes', 'accessory'];
     const ordered = [...items].sort((a, b) => {
         const rankA = WEAR_ORDER.indexOf(a.slot);
         const rankB = WEAR_ORDER.indexOf(b.slot);
@@ -39,7 +39,7 @@ export function CombinedLook({ entry }: CombinedLookProps) {
     });
 
     const layer = ordered.find((item) => item.slot === 'layer');
-    const top = ordered.find((item) => item.slot === 'top');
+    const base = ordered.find((item) => item.slot === 'dress' || item.slot === 'top');
     const bottom = ordered.find((item) => item.slot === 'bottom');
     const shoes = ordered.find((item) => item.slot === 'shoes');
     const accessories = ordered.filter((item) => item.slot === 'accessory');
@@ -92,16 +92,16 @@ export function CombinedLook({ entry }: CombinedLookProps) {
                             </figure>
                         )}
 
-                        {top && (
+                        {base && (
                             <figure className="relative z-10">
                                 <PrototypeVisual
-                                    slot={top.slot}
-                                    name={top.name}
-                                    image={top.image}
-                                    className="aspect-[4/3] w-full"
+                                    slot={base.slot}
+                                    name={base.name}
+                                    image={base.image}
+                                    className={base.slot === 'dress' ? 'aspect-[3/4] w-full' : 'aspect-[4/3] w-full'}
                                 />
                                 <figcaption className="mt-1 font-data text-[0.5625rem] uppercase tracking-[0.1em] text-obsidian-500">
-                                    Base · {top.name}
+                                    Base · {base.name}
                                 </figcaption>
                             </figure>
                         )}

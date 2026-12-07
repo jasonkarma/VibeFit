@@ -1,11 +1,12 @@
 import { motion } from 'framer-motion';
 import { useEffect, useMemo, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { ArrowLeft, RefreshCw } from 'lucide-react';
+import { ArrowLeft, ChevronDown, RefreshCw } from 'lucide-react';
 import type { RankedOutfit } from '@/types/domain';
 import { catalog } from '@/data/catalog';
 import { usePreferencesStore } from '@/store/preferencesStore';
 import { computeRelaxOptions } from '@/engine/relax';
+import { RECOMMENDATION_PAGE_SIZE } from '@/engine/recommend';
 import { parsePreferencesWithAi } from '@/services/aiStylist';
 import { PageTransition } from '@/components/ui/PageTransition';
 import { StepIndicator } from '@/components/ui/StepIndicator';
@@ -29,6 +30,8 @@ export function ResultsPage() {
 
     const preferences = usePreferencesStore((state) => state.preferences);
     const results = usePreferencesStore((state) => state.results);
+    const visibleCount = usePreferencesStore((state) => state.visibleResultCount);
+    const showMore = usePreferencesStore((state) => state.showMoreResults);
     const diagnostics = usePreferencesStore((state) => state.resultDiagnostics);
     const lastGeneratedAt = usePreferencesStore((state) => state.lastGeneratedAt);
     const applyPatch = usePreferencesStore((state) => state.applyPatch);
@@ -51,8 +54,10 @@ export function ResultsPage() {
     }, [hasRequiredInputs, navigate]);
 
     const relaxOptions = useMemo(
-        () => computeRelaxOptions(preferences, catalog),
-        [preferences],
+        () => results.length === 0 && lastGeneratedAt !== null
+            ? computeRelaxOptions(preferences, catalog)
+            : [],
+        [preferences, results.length, lastGeneratedAt],
     );
 
     /**
@@ -137,6 +142,8 @@ export function ResultsPage() {
 
     if (!hasRequiredInputs) return null;
     const budget = preferences.budget ?? 0;
+    const visibleResults = orderedResults.slice(0, visibleCount);
+    const shopsShown = new Set(visibleResults.flatMap((outfit) => outfit.items.map((item) => item.retailer))).size;
 
     function handleApplyRelax(patch: Partial<typeof preferences>) {
         applyPatch(patch);
@@ -198,6 +205,10 @@ export function ResultsPage() {
                 />
             ) : (
                 <>
+                    <p aria-live="polite" className="mb-4 text-sm text-obsidian-400">
+                        Showing {visibleResults.length} {visibleResults.length === 1 ? 'outfit' : 'outfits'}
+                        {' from '}{shopsShown} {shopsShown === 1 ? 'retailer' : 'retailers'}
+                    </p>
                     <motion.ul
                         variants={container}
                         initial="hidden"
@@ -205,18 +216,30 @@ export function ResultsPage() {
                         className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3"
                         aria-label="Recommended outfits"
                     >
-                        {orderedResults.map((entry, index) => (
+                        {visibleResults.map((entry, index) => (
                             <li key={entry.outfit.id}>
                                 <OutfitCard
                                     entry={entry}
                                     budget={budget}
                                     onOpen={handleOpenOutfit}
-                                    index={index}
+                                    index={index % RECOMMENDATION_PAGE_SIZE}
                                     aiReason={aiReasons[entry.outfit.id]}
                                 />
                             </li>
                         ))}
                     </motion.ul>
+
+                    {visibleCount < orderedResults.length && (
+                        <div className="mt-6 flex justify-center">
+                            <button
+                                type="button"
+                                onClick={showMore}
+                                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-champagne/40 bg-champagne/10 px-5 text-sm font-medium text-champagne transition-colors hover:bg-champagne/20"
+                            >
+                                Show more outfits <ChevronDown className="h-4 w-4" aria-hidden="true" />
+                            </button>
+                        </div>
+                    )}
 
                     <p className="mt-6 text-center text-[0.6875rem] text-obsidian-500">
                         Prices are snapshots. Each item shows its retrieval date and retailer link where available.

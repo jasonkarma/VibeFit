@@ -26,7 +26,7 @@ interface OutfitCardProps {
     aiReason?: string;
 }
 
-const WEAR_ORDER = ['layer', 'top', 'bottom', 'shoes', 'accessory'] as const;
+const WEAR_ORDER = ['layer', 'dress', 'top', 'bottom', 'shoes', 'accessory'] as const;
 
 export function OutfitCard({
     entry, budget, onOpen, index, aiReason, collectionPath = '/results',
@@ -37,11 +37,9 @@ export function OutfitCard({
     const orderedPieces = [...items].sort(
         (a, b) => WEAR_ORDER.indexOf(a.slot) - WEAR_ORDER.indexOf(b.slot),
     );
-    const heroProduct =
-        items.find((item) => item.slot === 'top' && item.image) ??
-        items.find((item) => item.image) ??
-        items.find((item) => item.slot === 'top') ??
-        items[0];
+    const heroProduct = items.find((item) => item.slot === 'dress' || item.slot === 'top')
+        ?? items.find((item) => item.image)
+        ?? items[0];
     const heroAccent = heroProduct?.colors[0] ? COLOR_SWATCHES[heroProduct.colors[0]] : undefined;
 
     return (

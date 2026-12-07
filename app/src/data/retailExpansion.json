@@ -1,0 +1,4342 @@
+{
+    "version": "1.6.0-retail-expansion",
+    "priceRetrievedAt": "2026-12-07",
+    "products": [
+        {
+            "id": "x-active-jogger",
+            "name": "Active Performance Jogger · Carbon Space Dye",
+            "retailer": "32 Degrees",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 16.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-active-performance-jogger?variant=47348437090393",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-active-jogger.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T7SMU605RT_CARBONSD_13511.jpg?v=1794929472",
+            "colors": [
+                "Gray"
+            ],
+            "styles": [
+                "Streetwear",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-aerosoles-eggnog",
+            "name": "Miles *Final Sale* · Eggnog/Black",
+            "retailer": "Aerosoles",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 55.97,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.aerosoles.com/products/miles-mid-block-heel-in-eggnog-black",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-aerosoles-eggnog.webp",
+            "imageSource": "https://www.aerosoles.com/cdn/shop/files/MILES-BLACKEGGNOG-PU-126-02.jpg?v=1793829357",
+            "colors": [
+                "Beige",
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-aerosoles-john",
+            "name": "John · Black",
+            "retailer": "Aerosoles",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 120.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.aerosoles.com/products/john-black-loafer",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-aerosoles-john.webp",
+            "imageSource": "https://www.aerosoles.com/cdn/shop/files/JOHN-BLK-SV-AEROSOLES_50cfb5b5-2e2b-428c-8a2c-decf1dd9fd0d.jpg?v=1791297027",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-allbirds-w",
+            "name": "Tree Runner - Kaikoura White (White Sole)",
+            "retailer": "Allbirds",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 100.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.allbirds.com/products/womens-tree-runners-kaikoura-white",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-allbirds-w.webp",
+            "imageSource": "https://www.allbirds.com/cdn/shop/files/TR3MKWW_SHOE_LEFT_GLOBAL_MENS_TREE_RUNNER_KAIKOURA_WHITE_WHITE.png?v=1751166469",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ballet-beige",
+            "name": "Flex Knit Ballet Flats · Nomad",
+            "retailer": "32 Degrees",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 11.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-flex-knit-ballet-flats?variant=44358854279257",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ballet-beige.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6SLSL27RT_NOMAD_1_cdede445-b2ee-4b1c-9074-fb11f1adb7d9.jpg?v=1768937486",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Classic",
+                "Bohemian",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ballet-black",
+            "name": "Flex Knit Ballet Flats · Black",
+            "retailer": "32 Degrees",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 11.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-flex-knit-ballet-flats?variant=44358854115417",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ballet-black.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6SLSL27RT_BLACK_1.jpg?v=1768937486",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-beckett-cognac",
+            "name": "Asher Oxfords - Men´s · Cognac",
+            "retailer": "Beckett Simonon",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 219.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.beckettsimonon.com/products/asher-oxfords-men-s?variant=46052179640506",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-beckett-cognac.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0175/8496/files/color_cognac_4_asher_oxfords.jpg?v=1782418890",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-beckett-oxford",
+            "name": "Asher Oxfords - Men´s · Black",
+            "retailer": "Beckett Simonon",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 219.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.beckettsimonon.com/products/asher-oxfords-men-s?variant=46052178854074",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-beckett-oxford.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0175/8496/files/color_black_4_asher_oxfords.jpg?v=1782418880",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-birdies-latte",
+            "name": "The Starling, First Flight - Latte Suede",
+            "retailer": "Birdies",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 80.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://birdies.com/products/womens-flats-starling-beige-suede",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-birdies-latte.webp",
+            "imageSource": "https://birdies.com/cdn/shop/files/Starling_Latte_Front34.png?v=1690849874&width=2048",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-birdies-velvet",
+            "name": "The Hummingbird Flower - Dark Teal Velvet",
+            "retailer": "Birdies",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 160.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://birdies.com/products/womens-flats-hummingbird-flower-dark-teal-velvet",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-birdies-velvet.webp",
+            "imageSource": "https://birdies.com/cdn/shop/files/HMF-DKV_WEB1.png?v=1787252287&width=2048",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-bonobos-chino",
+            "name": "The Chino 2.0 · Tea Leaves",
+            "retailer": "Bonobos",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 99.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://bonobos.com/products/stretch-washed-chino-tea-leaves-0",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-bonobos-chino.webp",
+            "imageSource": "https://bonobos.com/cdn/shop/files/PANT_CHINO-PANT_BPT10629S2022G_3_category.jpg?v=1793285257",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-bonobos-navy",
+            "name": "The 5-Pocket Chino 2.0 · Deep Navy",
+            "retailer": "Bonobos",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 99.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://bonobos.com/products/the-5-pocket-chino-2-0-deep-navy-0",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-bonobos-navy.webp",
+            "imageSource": "https://bonobos.com/cdn/shop/files/PANT_5-POCKET-PANT_BPT12354S0001B_1_01f24cdc-9d01-4a78-ba19-c61a8e92ef01.jpg?v=1786008236",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-chino-black",
+            "name": "Expandable Waistband Chino Pant · Black",
+            "retailer": "32 Degrees",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-expandable-waistband-chino-pant?variant=44515907960921",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-chino-black.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T5FMD705RT_BLACK_6664.jpg?v=1757430703",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-chino-olive",
+            "name": "Expandable Waistband Chino Pant · Deep Olive",
+            "retailer": "32 Degrees",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-expandable-waistband-chino-pant?variant=44515908223065",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-chino-olive.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FMD705RT_DEEP_OLIVE_3934.jpg?v=1789070680",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-clarks-men-casual",
+            "name": "Paulton Lace · Black",
+            "retailer": "Clarks",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 89.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.clarks.com/en-us/paulton-lace/26183395-p",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-clarks-men-casual.webp",
+            "imageSource": "https://cdn.media.amplience.net/i/clarks/26183395_GW_1",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-clarks-men-oxford",
+            "name": "Dresslite Ace · Black Lightweight Leather Oxford",
+            "retailer": "Clarks",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 105.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.clarks.com/en-us/dresslite-ace/26181966-p",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-clarks-men-oxford.webp",
+            "imageSource": "https://cdn.media.amplience.net/i/clarks/26181966_GW_1",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-clarks-w-loafer",
+            "name": "Westlynn Bella · Black Leather Loafers",
+            "retailer": "Clarks",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 105.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.clarks.com/en-us/westlynn-bella/26174456-p",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-clarks-w-loafer.webp",
+            "imageSource": "https://cdn.media.amplience.net/i/clarks/26174456_GW_1",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-denim-indigo",
+            "name": "Stretch Denim Relaxed Jean · Raw Indigo",
+            "retailer": "32 Degrees",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-stretch-denim-relaxed-jean?variant=43465019129945",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-denim-indigo.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FLAT55RT_RAW_INDIGO_1804.jpg?v=1791915472",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Streetwear",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-dockers-gray",
+            "name": "Workday Khakis, Slim Fit · Burma Grey",
+            "retailer": "Dockers",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://us.dockers.com/products/workday-khakis-slim-fit-362720042",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-dockers-gray.webp",
+            "imageSource": "https://us.dockers.com/cdn/shop/files/WORKDAY-KHAKI-SLIM-BURMA-GREY-front-362720042.png?v=1791983253",
+            "colors": [
+                "Gray"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-faherty-linen",
+            "name": "Short-Sleeve Palma Linen Shirt - Indigo Basketweave",
+            "retailer": "Faherty",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 74.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://fahertybrand.com/products/ss-palma-linen-shirt-indigo-basketweave",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-faherty-linen.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0359/8357/files/SP26-Faherty-Mens-MWS2515-IGB-SsPalmaLinenShirt-IndigoBasketweave_OM_FULL_BODY_1_Web.jpg?v=1769194723",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-faherty-olive",
+            "name": "Stretch Terry 5-Pocket Pant - Grove Olive",
+            "retailer": "Faherty",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 149.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://fahertybrand.com/products/stretch-terry-5pocket-grove-olive",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-faherty-olive.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0359/8357/files/MBF2440-GVO_Stretch_Terry_5pocket_OM_FULL_BODY_1_Web.jpg?v=1789670173",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic",
+                "Bohemian"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-faherty-sage-linen",
+            "name": "Sunwashed Linen Shirt - Sage Leaf Stripe",
+            "retailer": "Faherty",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 148.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://fahertybrand.com/products/sunwashed-linen-shirt-sage-leaf-stripe",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-faherty-sage-linen.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0359/8357/files/MWU2611-SLZ_Sunwashed_Linen_Shirt_OM_FULL_BODY_1_Web.jpg?v=1794508690",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-grant-derby",
+            "name": "Moc Toe Derby Saddle Tan",
+            "retailer": "Grant Stone",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 412.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.grantstoneshoes.com/products/moc-toe-derby-saddle-tan",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-grant-derby.webp",
+            "imageSource": "https://www.grantstoneshoes.com/cdn/shop/files/derby-moc-saddle-tan-1.jpg?v=1793647014",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-grant-oxford",
+            "name": "Cap Toe Oxford - Black Calf",
+            "retailer": "Grant Stone",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 395.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.grantstoneshoes.com/products/cap-toe-oxford-black-calf",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-grant-oxford.webp",
+            "imageSource": "https://www.grantstoneshoes.com/cdn/shop/files/1F7A1725-Edit-Edit_feefdbab-31c0-483a-9593-99093423a51d.jpg?v=1783607642",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-blazer-double",
+            "name": "Double-Breasted Blazer · Black",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1232584036.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-blazer-double.webp",
+            "imageSource": "https://image.hm.com/assets/hm/56/5b/565b9fcee3dde104944673472c1f08810f7153e8.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-blazer-twill",
+            "name": "Single-Breasted Twill Blazer · Black",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1351408001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-blazer-twill.webp",
+            "imageSource": "https://image.hm.com/assets/hm/1e/53/1e53c53a0c3069fd5676705eb54aee49a8463cc7.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-blazer-twill-alt",
+            "name": "Single-Breasted Twill Blazer · Dark brown",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1351408002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-blazer-twill-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/88/4e/884ebe763f4c88a3f6d6fc2cb5ad29af7c461746.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-bow-slingback",
+            "name": "Bow-Detail Satin Slingbacks · Red",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 44.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1339781002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-bow-slingback.webp",
+            "imageSource": "https://image.hm.com/assets/hm/d3/37/d3375394057914573e9b9d4b5fcc580b28788e1f.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-chelsea",
+            "name": "Chunky Chelsea Boots · Dark brown",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1341905001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-chelsea.webp",
+            "imageSource": "https://image.hm.com/assets/hm/ed/07/ed07d87e14364b062f8dfab1936b2945d9345bba.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Streetwear",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-crease-pant",
+            "name": "Crease-Front Pants · Dark gray melange",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 24.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1351028007.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-crease-pant.webp",
+            "imageSource": "https://image.hm.com/assets/hm/4f/81/4f81a3375c132577abd57169e01d3ba260a75fd4.jpg?imwidth=768",
+            "colors": [
+                "Gray"
+            ],
+            "styles": [
+                "Trendy",
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-drape-blouse",
+            "name": "Draped Cape Blouse · Black",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1370049001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-drape-blouse.webp",
+            "imageSource": "https://image.hm.com/assets/hm/bd/02/bd02207746d48e9b76ae5c89c3060a31e3a39377.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-drape-dress",
+            "name": "Draped Jersey Dress · Black",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1365041002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-drape-dress.webp",
+            "imageSource": "https://image.hm.com/assets/hm/0d/42/0d42b98069762094ec22b70dc4ec260b306e8071.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-halter-dress",
+            "name": "Chiffon Halterneck Dress · Light beige/patterned",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 69.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1338849002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-halter-dress.webp",
+            "imageSource": "https://image.hm.com/assets/hm/de/64/de645c8e33f1ca091eef460277e8ce1a83a56498.jpg?imwidth=768",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-jacket-collar",
+            "name": "Stand-Up Collar Jacket · Black",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1385436001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-jacket-collar.webp",
+            "imageSource": "https://image.hm.com/assets/hm/4d/93/4d93974146b3d17326f9fdc1ba69f5efeec5fc6d.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-black-blazer",
+            "name": "Slim-Fit Jacket · Black",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Menswear",
+            "price": 79.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1250484001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-black-blazer.webp",
+            "imageSource": "https://image.hm.com/assets/hm/25/84/2584a7bedd79c9136a541bd28560f81a17c01e35.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-black-trouser",
+            "name": "Slim-Fit Suit Pants · Black",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1252892001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-black-trouser.webp",
+            "imageSource": "https://image.hm.com/assets/hm/56/cd/56cdae940ac9aba3dbd61c1b25bd981d5d052d3d.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-chelsea",
+            "name": "Chelsea Boots · Black",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1238685001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-chelsea.webp",
+            "imageSource": "https://image.hm.com/assets/hm/43/6f/436f00a1717b4b8d5fdeee258338e88236016f26.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Trendy",
+                "Classic",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-cord",
+            "name": "Regular-Fit Corduroy Shirt · Navy blue",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1289456021.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-cord.webp",
+            "imageSource": "https://image.hm.com/assets/hm/d5/f7/d5f777e17f1d5f3945011e4e819449e3053554d4.jpg?imwidth=768",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Classic",
+                "Bohemian",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-derby",
+            "name": "Derby Shoes · Black",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1261294001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-derby.webp",
+            "imageSource": "https://image.hm.com/assets/hm/82/e2/82e23b55ef010d87e86ffee0b4ef00d6e69e5fdf.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-gray-blazer",
+            "name": "Slim-Fit Jacket · Dark brown",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Menswear",
+            "price": 79.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1250484015.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-gray-blazer.webp",
+            "imageSource": "https://image.hm.com/assets/hm/71/27/7127dc29569223c5fc71c0d96446f5f8457c4b08.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-gray-trouser",
+            "name": "Slim-Fit Suit Pants · Dark brown",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1252892012.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-gray-trouser.webp",
+            "imageSource": "https://image.hm.com/assets/hm/af/8a/af8a85c4161ad84192c1425e4c10d3c50425fa36.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-iron",
+            "name": "Slim Fit Easy-iron Shirt · Black",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 24.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1242812003.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-iron.webp",
+            "imageSource": "https://image.hm.com/assets/hm/cb/f6/cbf64d7c77bd043a35f5247fe494061d69f28ebd.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-iron-alt",
+            "name": "Slim Fit Easy-iron Shirt · Light blue",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 24.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1242812006.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-iron-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/ef/04/ef04a59af088a3068cfb169bfd9eb330db124d3c.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-linen",
+            "name": "Relaxed-Fit Linen-Blend Resort Shirt  · Dark brown",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1307418014.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-linen.webp",
+            "imageSource": "https://image.hm.com/assets/hm/38/a5/38a53b8bfaf4db7fc0e887294a896304a19a2ab2.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-loafer",
+            "name": "Penny Loafers · Black",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 59.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1316023001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-loafer.webp",
+            "imageSource": "https://image.hm.com/assets/hm/5b/6f/5b6f97e4e29efbbd18ec509a5ca960b4c4143a61.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-navy-blazer",
+            "name": "Slim-Fit Jacket · Navy blue",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Menswear",
+            "price": 79.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1250484003.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-navy-blazer.webp",
+            "imageSource": "https://image.hm.com/assets/hm/a2/03/a20364dd9d48b0abeeeabd0f4bde0c6970011e08.jpg?imwidth=768",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-navy-trouser",
+            "name": "Slim-Fit Suit Pants · Dark blue",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1252892003.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-navy-trouser.webp",
+            "imageSource": "https://image.hm.com/assets/hm/d0/48/d048246d9385d9ed7f3138a633dde655229b3d30.jpg?imwidth=768",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-overshirt",
+            "name": "Denim Overshirt with Coated Collar · Dark brown",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Menswear",
+            "price": 54.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1366266001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-overshirt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/aa/13/aa13a65340b336154219d485e12163177b52ca65.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Streetwear",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-oxford",
+            "name": "Regular Fit Oxford Shirt · White",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1257417001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-oxford.webp",
+            "imageSource": "https://image.hm.com/assets/hm/89/13/8913dc6e753aa72d77048eab66bfd0854bbfb0d5.jpg?imwidth=768",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-oxford-alt",
+            "name": "Regular Fit Oxford Shirt · Black",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1257417004.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-oxford-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/72/55/7255afa5b80a8d74b2d0510d838283b3d7b7229c.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-sneaker",
+            "name": "Sneakers · White",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1289931001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-sneaker.webp",
+            "imageSource": "https://image.hm.com/assets/hm/8e/47/8e471f123d4b4d934ce72ab43fceb203d45e8e32.jpg?imwidth=768",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-sneaker-alt",
+            "name": "Sneakers · Beige",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1289931008.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-sneaker-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/21/dc/21dc9dc934aa0893aa4925f0c981c6e6ae9ab666.jpg?imwidth=768",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Minimalist",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-men-velvet-trouser",
+            "name": "Regular-Fit Velvet Suit Pants · Black",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 59.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1308070001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-men-velvet-trouser.webp",
+            "imageSource": "https://image.hm.com/assets/hm/a7/a7/a7a75f48da1e6a6bfad737adb7a4ae5c348c7b55.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-oxford",
+            "name": "Oxford Shirt · Blue",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 24.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.0925212048.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-oxford.webp",
+            "imageSource": "https://image.hm.com/assets/hm/0b/82/0b8291c5663d94578e3c47d04cec21db0cf344aa.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-oxford-alt",
+            "name": "Oxford Shirt · Light pink/striped",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 24.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.0925212055.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-oxford-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/1f/c1/1fc19fc84aa204607aaee9327501a0804b22ecc3.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-peplum",
+            "name": "Puff-Sleeved Peplum Blouse · Light pink",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1365583002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-peplum.webp",
+            "imageSource": "https://image.hm.com/assets/hm/4b/8f/4b8f8dfce9b3434c8c0c5ce997dc7de0b79d7b2b.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-pleat-dress",
+            "name": "Pleated Bandeau Dress · Beige/leopard print",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 69.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1349222001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-pleat-dress.webp",
+            "imageSource": "https://image.hm.com/assets/hm/ac/65/ac657d4fb920d0d90038e4c175df47a6f151ae6f.jpg?imwidth=768",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-rope-dress",
+            "name": "Rope-Detail High-Low Dress · Navy blue",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 89.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1349210001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-rope-dress.webp",
+            "imageSource": "https://image.hm.com/assets/hm/85/72/8572eda6a1c010472cf44aa5dbaf62c703b2e821.jpg?imwidth=768",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-satin-dress",
+            "name": "Satin Bandeau Dress · Olive green",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1350459002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-satin-dress.webp",
+            "imageSource": "https://image.hm.com/assets/hm/a0/f1/a0f1c510ddc3f17639f25a693d30a0f35669cc9c.jpg?imwidth=768",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-satin-shoe",
+            "name": "Heeled Satin Slingbacks · Black",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 44.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1352482001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-satin-shoe.webp",
+            "imageSource": "https://image.hm.com/assets/hm/eb/f0/ebf085ed6c6ec748595430345945ffcbec5846a2.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-sequin-jacket",
+            "name": "Sequined Jacket · Ivory",
+            "retailer": "H&M",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 69.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1353615001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-sequin-jacket.webp",
+            "imageSource": "https://image.hm.com/assets/hm/96/e2/96e22ba48aa934522c2dd7eaec5aaf1b0b0af6f6.jpg?imwidth=768",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-sequin-mini",
+            "name": "Sequined Mini Dress · Burgundy",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1360593004.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-sequin-mini.webp",
+            "imageSource": "https://image.hm.com/assets/hm/c8/a7/c8a7d0cf3dd808a54e9181b1eb5bb24fea25b993.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-shirt",
+            "name": "Shirt · Black",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1220978026.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-shirt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/ea/36/ea360528ef6411a86abd813103fc2e43e4ad5c28.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-shirt-blue",
+            "name": "Oversized Shirt · Light blue",
+            "retailer": "H&M",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1363323002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-shirt-blue.webp",
+            "imageSource": "https://image.hm.com/assets/hm/67/5d/675d19beb2e3bf17f0088f809bdf75c14a922db3.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-shirt-dress",
+            "name": "Cotton Shirt Dress with Belt · Red",
+            "retailer": "H&M",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 59.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1363263003.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-shirt-dress.webp",
+            "imageSource": "https://image.hm.com/assets/hm/0d/96/0d96139dbbb2fbddba16f1009cd3059a8f1e2331.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Bohemian"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-slacks",
+            "name": "Slacks · Black",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1295947001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-slacks.webp",
+            "imageSource": "https://image.hm.com/assets/hm/21/84/21840d8e653cdfa002a995da37200385917c8ef3.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-slacks-alt",
+            "name": "Slacks · Navy blue",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1295947002.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-slacks-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/d2/e5/d2e51bae425dbe8ca3743f8e903e5c6af24e5be6.jpg?imwidth=768",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-slacks-third",
+            "name": "Slacks · Dark taupe",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1295947017.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-slacks-third.webp",
+            "imageSource": "https://image.hm.com/assets/hm/fa/48/fa4804d0b9b9fcf441fa516e99139cbf11ac3d81.jpg?imwidth=768",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-slingback",
+            "name": "Heeled Slingbacks · Red",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1356801003.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-slingback.webp",
+            "imageSource": "https://image.hm.com/assets/hm/53/cc/53cc4f6ef080301dd9408026e73a1faf1a1340f0.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-slingback-alt",
+            "name": "Heeled Slingbacks · Black",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1356801001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-slingback-alt.webp",
+            "imageSource": "https://image.hm.com/assets/hm/9d/9b/9d9b0ac69332b8a738142275a72f517a98f39268.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-velvet-flat",
+            "name": "Velvet Flats · Red",
+            "retailer": "H&M",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 39.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1352150003.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-velvet-flat.webp",
+            "imageSource": "https://image.hm.com/assets/hm/56/6b/566b7f88d5a87606a60db7940ee6057710472dc1.jpg?imwidth=768",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-hm-wide-pant",
+            "name": "Wide-Leg Pleated Pants · Black",
+            "retailer": "H&M",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 44.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www2.hm.com/en_us/productpage.1346999001.html",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-hm-wide-pant.webp",
+            "imageSource": "https://image.hm.com/assets/hm/30/6f/306f1fe49bb7fe58650f4d7475b596f94264e501.jpg?imwidth=768",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Trendy",
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-karako-oxford",
+            "name": "Antonio Cerrelli Black Lace-Up Dress Shoes · Blk",
+            "retailer": "Karako Suits",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 49.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://karakosuits.com/products/antonio-cerrelli-black-wide-lace-up-dress-shoes",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-karako-oxford.webp",
+            "imageSource": "https://karakosuits.com/cdn/shop/files/8000-Black--01.jpg?v=1795532605",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-knit-dress",
+            "name": "Soft Rib Midi Dress · Olive Scent",
+            "retailer": "32 Degrees",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 9.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-soft-rib-midi-dress?variant=43449505644633",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-knit-dress.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FLR960RT_OLIVE_SCENT_1037.jpg?v=1781879750",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-m-black-blazer",
+            "name": "Velocity Merino Suit Jacket - Black",
+            "retailer": "Ministry of Supply",
+            "slot": "layer",
+            "department": "Menswear",
+            "price": 598.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/mens-velocity-merino-suit-jacket-black-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-m-black-blazer.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/1623782770-mos-flats-men-s-velocity-merino-blazer-black-wool-front_4738ad2c-52bb-4d82-9ade-d7dc79037581.jpg?v=1794946712",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-m-black-pants",
+            "name": "Velocity Merino Dress Pant - Black",
+            "retailer": "Ministry of Supply",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 248.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/mens-velocity-merino-dress-pant-black-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-m-black-pants.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/MoS---Flats---Men_s---Velocity-Suit-Pant---Front_-Black.jpg?v=1762443591",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-m-jacket",
+            "name": "Velocity Merino Suit Jacket - Navy",
+            "retailer": "Ministry of Supply",
+            "slot": "layer",
+            "department": "Menswear",
+            "price": 598.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/mens-velocity-merino-suit-jacket-navy-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-m-jacket.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/Flats---M_s-Velocity-Merino-Suit-Jacket---Front---Dark-Navy.jpg?v=1764008128",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-m-pants",
+            "name": "Velocity Merino Dress Pant - Navy",
+            "retailer": "Ministry of Supply",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 248.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/mens-velocity-merino-dress-pant-navy-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-m-pants.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/Flats---M_s-Velocity-Merino-Suit-Pant---Front---Dark-Navy.jpg?v=1764008126",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-m-white-shirt",
+            "name": "AeroZero Poplin Dress Shirt - White",
+            "retailer": "Ministry of Supply",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 99.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/mens-aerozero-dress-shirt-white-mps-ar7-0",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-m-white-shirt.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0309/2321/files/mos-flat-mens-aero-zero-dress-shirt-white-1_c1641756-7a98-4ab0-b3c8-46cf65bd05e2.jpg?v=1762442208",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-w-blazer",
+            "name": "Velocity Merino Tailored Blazer - Indigo",
+            "retailer": "Ministry of Supply",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 548.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/womens-velocity-merino-tailored-blazer-indigo-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-w-blazer.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/hf_20261111_175145_3b16994e-b835-456f-8ac8-62ebd49e6d18.png?v=1794421743",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-w-pants",
+            "name": "Velocity Merino Relaxed Pant - Indigo",
+            "retailer": "Ministry of Supply",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 248.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/womens-velocity-merino-relaxed-pant-indigo-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-w-pants.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/hf_20261111_175148_aa86de8a-8deb-4494-8565-7ffddeb8d8d0.png?v=1794421744",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-ministry-w-shirt",
+            "name": "AeroZero Poplin Classic Shirt - Pink",
+            "retailer": "Ministry of Supply",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 99.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.ministryofsupply.com/products/womens-aerozero-classic-shirt-pink-mps",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-ministry-w-shirt.webp",
+            "imageSource": "https://www.ministryofsupply.com/cdn/shop/files/MoS_-_Flats_-_Women_s_-_AeroZero_Classic_Shirt_-_Chambray_Blue_-_Front_Chambray_Blue_Pink.jpg?v=1756283369",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-black-dress",
+            "name": "Sarah Dress - Recycled WonderTex :: Black",
+            "retailer": "M.M.LaFleur",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 279.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/sarah-black",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-black-dress.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/119_SarahDress_Black_Wondertex_06141.jpg?v=1790392232",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-ivory-tank",
+            "name": "Vicky Tank - Silk Charmeuse Blend :: Ivory",
+            "retailer": "M.M.LaFleur",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 175.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/vicky-silk-charm-ivory",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-ivory-tank.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/84_Vicky_Top_Ivory__05741.jpg?v=1787924576",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-metallic-dress",
+            "name": "Queenie Dress - Hammered Metallic :: Gunmetal",
+            "retailer": "M.M.LaFleur",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 249.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/queenie-gunmetal",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-metallic-dress.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/38_QueenieDress_Multi_HammeredMetallic_00042.jpg?v=1793990651",
+            "colors": [
+                "Gray"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-navy-drape",
+            "name": "Didion Drape Top - Silk Charmeuse Blend :: Dark Navy",
+            "retailer": "M.M.LaFleur",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 195.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/didion-dark-navy",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-navy-drape.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/70_DidionTop_DarkNavy_WashableSilkCharmeuse_07700_efcf99d4-0217-44dc-bb7e-7ecf6e6331f2.jpg?v=1796275656",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-navy-dress",
+            "name": "Lancia Travel Dress - OrigamiTech :: Dark Navy",
+            "retailer": "M.M.LaFleur",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 259.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/lancia-dark-navy",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-navy-dress.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/MLF12900_LanciaDress_Origamitech_DarkNavy_LNC1DNV_OF_Front_1.jpg?v=1726768852",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-print-dress",
+            "name": "Rani Slinky Dress - Light Printed Jersey :: Wild Terrain",
+            "retailer": "M.M.LaFleur",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 279.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/rani-wild-terrain",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-print-dress.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/53_RaniDress_WildTerrain_LightPrintedJersey_03909.jpg?v=1794930233",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-wool-blazer",
+            "name": "O'Hara \"The Editor\" Blazer - Chevron Tweed :: Camel Multi",
+            "retailer": "M.M.LaFleur",
+            "slot": "layer",
+            "department": "Womenswear",
+            "price": 679.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/ohara-camel-multi",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-wool-blazer.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/51_O_HaraBlazer_CamelMulti_ChevronTweed_07961.jpg?v=1794929949",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-mm-wool-skirt",
+            "name": "Cobble Hill Skirt - Chevron Tweed :: Camel Multi",
+            "retailer": "M.M.LaFleur",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 399.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://mmlafleur.com/products/cobble-hill-camel-multi",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-mm-wool-skirt.webp",
+            "imageSource": "https://mmlafleur.com/cdn/shop/files/52_CobbleHillSkirt_CamelMulti_ChevronTweed_08213.jpg?v=1794930054",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-nisolo-gold",
+            "name": "Huarache Oxford Gold",
+            "retailer": "Nisolo",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 129.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://nisolo.com/products/womens-huarache-oxford-gold",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-nisolo-gold.webp",
+            "imageSource": "https://nisolo.com/cdn/shop/files/WF-1528-GLDPAIR.jpg?v=1784911484",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-nisolo-men",
+            "name": "Huarache Slip On Brandy",
+            "retailer": "Nisolo",
+            "slot": "shoes",
+            "department": "Menswear",
+            "price": 129.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://nisolo.com/products/mens-huarache-slip-on-brandy",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-nisolo-men.webp",
+            "imageSource": "https://nisolo.com/cdn/shop/files/MF-1529-BRA_ANGLED_PAIR_d278a7b1-dd78-4464-8ab1-add91df0594a.jpg?v=1786132819",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-black-maxi",
+            "name": "Ivona Long Sleeve Maxi Dress - Black",
+            "retailer": "Petal & Pup",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 99.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/ivona-long-sleeve-maxi-dress-black",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-black-maxi.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/dresses-ivona-long-sleeve-maxi-dress-black-1270210809.jpg?v=1796149120&width=2048",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-cobalt-jean",
+            "name": "Kendall Straight Leg Jeans - Cobalt Blue",
+            "retailer": "Petal & Pup",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 89.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/kendall-straight-leg-jeans-cobalt-blue",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-cobalt-jean.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/bottoms-kendall-straight-leg-jeans-cobalt-blue-1270427315.jpg?v=1796149081&width=2048",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Streetwear",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-lace-maxi",
+            "name": "Wiley Strapless Lace Maxi Dress - Black",
+            "retailer": "Petal & Pup",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 89.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/wiley-strapless-lace-maxi-dress-black",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-lace-maxi.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/petal-and-pup-usa-dresses-wiley-strapless-lace-maxi-dress-black-1238481505.jpg?v=1778857385&width=2048",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-mesh",
+            "name": "Ellera Mesh Top - Cream",
+            "retailer": "Petal & Pup",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 55.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/ellera-mesh-top-cream",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-mesh.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/tops-ellera-mesh-top-cream-1269691906.jpg?v=1796235326&width=2048",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-mesh-skirt",
+            "name": "Railey Mesh Skirt - Brown Abstract Print",
+            "retailer": "Petal & Pup",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 69.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/railey-mesh-skirt-brown-abstract-print",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-mesh-skirt.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/bottoms-railey-mesh-skirt-brown-abstract-print-1269546592.jpg?v=1796235368&width=2048",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-pink",
+            "name": "Jasmine Off Shoulder Top - Pink",
+            "retailer": "Petal & Pup",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 65.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/jasmine-off-shoulder-top-pink",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-pink.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/tops-jasmine-off-shoulder-top-pink-1269546649.jpg?v=1796235349&width=2048",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-printed-maxi",
+            "name": "Jacarta Maxi Dress - Brown Abstract Print",
+            "retailer": "Petal & Pup",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 109.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/jacarta-maxi-dress-brown-abstract-print",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-printed-maxi.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/dresses-jacarta-maxi-dress-brown-abstract-print-1269546654.jpg?v=1796235435&width=2048",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-purple-midi",
+            "name": "Talyne Maxi Dress - Blue Geo",
+            "retailer": "Petal & Pup",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 99.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/talyne-maxi-dress-blue-geo",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-purple-midi.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/dresses-talyne-maxi-dress-blue-geo-1270433191.jpg?v=1796148932&width=2048",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-red-maxi",
+            "name": "Keira Strapless Maxi Dress - Burgundy",
+            "retailer": "Petal & Pup",
+            "slot": "dress",
+            "department": "Womenswear",
+            "price": 89.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/keira-strapless-maxi-dress-burgundy",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-red-maxi.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/petal-and-pup-usa-dresses-keira-strapless-maxi-dress-burgundy-1238475684.jpg?v=1778857322&width=2048",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-petal-satin-pant",
+            "name": "Mersea Track Pant - Brown Satin",
+            "retailer": "Petal & Pup",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 79.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://petalandpup.com/products/mersea-track-pant-brown-satin",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-petal-satin-pant.webp",
+            "imageSource": "https://petalandpup.com/cdn/shop/files/bottoms-mersea-track-pant-brown-satin-1266962520.jpg?v=1796235517&width=2048",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Streetwear",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-polo-navy",
+            "name": "Air Luxe Polo · Navy Blazer",
+            "retailer": "32 Degrees",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 7.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-air-luxe-polo?variant=44465249943641",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-polo-navy.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FMVL02RT_NAVY_BLAZER_1152.jpg?v=1785876449",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-rose-dress-shoe",
+            "name": "Lova Champagne Leather",
+            "retailer": "Steve Madden",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 109.95,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.stevemadden.com/products/lova-champagne-leather",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-rose-dress-shoe.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_LOVA_CHAMPAGNE-LEATHER_01_7b507687-0379-49bf-801e-f3f2f384cede.jpg?v=1796231783",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-rothys-black",
+            "name": "The Point II - Black",
+            "retailer": "Rothy’s",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 109.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://rothys.com/products/womens-pointed-toe-flat-black",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-rothys-black.webp",
+            "imageSource": "https://rothys.com/cdn/shop/files/152_PointII_Black_PrimaryOverhead3738_8ef790aa-976b-4200-af6b-452a6e8f19fc.jpg?v=1788056186",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-rothys-navy",
+            "name": "The Point II - Deep Navy",
+            "retailer": "Rothy’s",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 109.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://rothys.com/products/womens-pointed-toe-flat-deep-navy",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-rothys-navy.webp",
+            "imageSource": "https://rothys.com/cdn/shop/files/152_PointII_DeepNavy_PrimaryOverhead_08d7a009-ce76-4d37-841f-7c7244bd06b1.jpg?v=1788056185",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-rothys-red",
+            "name": "The Point II - Lollipop Red",
+            "retailer": "Rothy’s",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 109.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://rothys.com/products/womens-pointed-toe-flat-lollipop-red",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-rothys-red.webp",
+            "imageSource": "https://rothys.com/cdn/shop/files/152_PointII_LollipopRed_PrimaryOverhead_98fbdbe8-b2fa-41b8-9385-161e1e61a07c.jpg?v=1788056185",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-rothys-tan",
+            "name": "The Point II - Tan Woven",
+            "retailer": "Rothy’s",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 109.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://rothys.com/products/womens-pointed-toe-flat-tan-woven",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-rothys-tan.webp",
+            "imageSource": "https://rothys.com/cdn/shop/files/152_PointII_TanWoven_PrimaryOverhead_4111_4bd99dec-179f-4f81-b130-2a770b331afa.jpg?v=1788056183",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Bohemian",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-sm-doretta",
+            "name": "Doretta Light Blue Mesh",
+            "retailer": "Steve Madden",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 89.95,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.stevemadden.com/products/doretta-mesh-light-blue",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-sm-doretta.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_DORETTA-MESH_LIGHT-BLUE-PATENT_01.jpg?v=1795534725",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-sm-silver-shoe",
+            "name": "Dolly Rhinestones",
+            "retailer": "Steve Madden",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 119.95,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.stevemadden.com/products/dolly-r-rhinestones",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-sm-silver-shoe.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_DOLLY-R_RHINESTONE_01.jpg?v=1796074721",
+            "colors": [
+                "Gray"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-solenne-black",
+            "name": "Solenne Black Crocodile",
+            "retailer": "Steve Madden",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 139.95,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.stevemadden.com/products/solenne-black-crocodile",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-solenne-black.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/2170/8465/files/STEVEMADDEN_SHOES_SOLENNE-LIVV_BLACK-CROCO_01.jpg?v=1794946501",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-suitshop-bow",
+            "name": "Hand Tied Grosgrain Bow Tie · Black",
+            "retailer": "SuitShop",
+            "slot": "accessory",
+            "department": "Menswear",
+            "price": 24.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://suitshop.com/products/grosgrain-bow-tie/?variant=40623900917933",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-suitshop-bow.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1025/3059/files/Grosgrain_Black_bowtie_2000x2000_crop_center.jpg?v=1765141482",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-suitshop-tux-pants",
+            "name": "Black Tuxedo Pants",
+            "retailer": "SuitShop",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 70.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://suitshop.com/products/mens-black-tuxedo-pants/",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-suitshop-tux-pants.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1025/3059/files/BlackTux_Pants_Front_1500x2000_crop_center.jpg?v=1764901888",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-suitshop-tux-shirt",
+            "name": "Classic Tuxedo Shirt · White",
+            "retailer": "SuitShop",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 49.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://suitshop.com/products/classic-tuxedo-shirt/",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-suitshop-tux-shirt.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1025/3059/files/ClassicBlackTuxedoShirt_Front_1500x2000_crop_center.jpg?v=1764904483",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-taylor-oxford",
+            "name": "The Jack in Crescent Plaid Oxford",
+            "retailer": "Taylor Stitch",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 138.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.taylorstitch.com/products/jack-in-crescent-plaid-oxford-2610",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-taylor-oxford.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_The_Jack_in_Crescent_Plaid_Oxford_PDP_002.jpg?v=1791240559",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-taylor-soil",
+            "name": "The Jack in Soil Oxford",
+            "retailer": "Taylor Stitch",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 128.0,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.taylorstitch.com/products/jack-in-soil-oxford-2610",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-taylor-soil.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/0070/1922/files/Q426_The_Jack_in_Soil_Oxford_PDP_002.jpg?v=1791226414",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tc-khaki-short",
+            "name": "7\" Khaki Classic Twill Shorts",
+            "retailer": "True Classic",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 44.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.trueclassictees.com/products/khaki-lightweight-stretch-twill-chino-short",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tc-khaki-short.webp",
+            "imageSource": "https://www.trueclassictees.com/cdn/shop/files/4810_KHAKI_2_33195c02-29cc-4aeb-be64-ff43d755ffbd.jpg?v=1762282153",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tc-navy-short",
+            "name": "7\" Navy Classic Twill Shorts",
+            "retailer": "True Classic",
+            "slot": "bottom",
+            "department": "Menswear",
+            "price": 44.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.trueclassictees.com/products/navy-lightweight-stretch-twill-chino-short",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tc-navy-short.webp",
+            "imageSource": "https://www.trueclassictees.com/cdn/shop/files/4810_NAVY_2_74d96550-6ee8-4b8b-8a28-b29a4bb3a9e0.jpg?v=1762282151",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tc-oxford-black",
+            "name": "Black Stretch Oxford Long Sleeve Shirt",
+            "retailer": "True Classic",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.trueclassictees.com/products/black-stretch-oxford-long-sleeve-button-up-shirt",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tc-oxford-black.webp",
+            "imageSource": "https://www.trueclassictees.com/cdn/shop/files/4236_BLACK_3.jpg?v=1690565189",
+            "colors": [
+                "Black"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tc-oxford-blue",
+            "name": "Banker Blue Stretch Oxford Long Sleeve Shirt",
+            "retailer": "True Classic",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.trueclassictees.com/products/banker-blue-stretch-oxford-long-sleeve-button-up-shirt",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tc-oxford-blue.webp",
+            "imageSource": "https://www.trueclassictees.com/cdn/shop/files/4236_BANKERBLUE_3.jpg?v=1690565919",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tc-oxford-white",
+            "name": "White Stretch Oxford Long Sleeve Button Up Shirt",
+            "retailer": "True Classic",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 29.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.trueclassictees.com/products/white-stretch-oxford-long-sleeve-button-up-shirt",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tc-oxford-white.webp",
+            "imageSource": "https://www.trueclassictees.com/cdn/shop/files/4236_WHITE_3.jpg?v=1690565344",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tee-navy",
+            "name": "Cool Long Sleeve T-Shirt · Navy",
+            "retailer": "32 Degrees",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 7.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-cool-long-sleeve-t-shirt?variant=47630932869209",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tee-navy.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T7SM9541RT_NAVY_17929_6095a9ec-f49c-48a9-872b-42995ea57f10.jpg?v=1796252398",
+            "colors": [
+                "Navy"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tee-teal",
+            "name": "Cool Long Sleeve T-Shirt · Dusty Teal Heather",
+            "retailer": "32 Degrees",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 7.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-cool-long-sleeve-t-shirt?variant=47630933524569",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tee-teal.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T7SM9541RT_DUSTY_TEAL_HT_022.jpg?v=1795452327",
+            "colors": [
+                "Colorful"
+            ],
+            "styles": [
+                "Minimalist",
+                "Trendy",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tee-white",
+            "name": "Soft Rib Fitted T-Shirt · White",
+            "retailer": "32 Degrees",
+            "slot": "top",
+            "department": "Womenswear",
+            "price": 4.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-soft-rib-fitted-t-shirt?variant=43119559737433",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tee-white.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6SLR917RT_WHITE_6082_3f7c72e4-4905-42d4-b494-8c176568c1ac.jpg?v=1773168827",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-tee-white-men",
+            "name": "Cool Long Sleeve T-Shirt · White",
+            "retailer": "32 Degrees",
+            "slot": "top",
+            "department": "Menswear",
+            "price": 7.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/mens-cool-long-sleeve-t-shirt?variant=47630933196889",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-tee-white-men.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T7SM9541RT_WHITE_17891.jpg?v=1796402085",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-twill-beige",
+            "name": "Soft Twill Pant · Cornstalk",
+            "retailer": "32 Degrees",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-soft-twill-pant?variant=43465054683225",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-twill-beige.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FLXD05RT_CORNSTALK_11.jpg?v=1789573001",
+            "colors": [
+                "Beige"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic",
+                "Bohemian"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-twill-olive",
+            "name": "Soft Twill Pant · Dark Olive",
+            "retailer": "32 Degrees",
+            "slot": "bottom",
+            "department": "Womenswear",
+            "price": 19.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-soft-twill-pant?variant=43465054879833",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-twill-olive.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FLXD05RT_DARK_OLIVE_14.jpg?v=1789573013",
+            "colors": [
+                "Earth Tones"
+            ],
+            "styles": [
+                "Bohemian",
+                "Minimalist",
+                "Streetwear"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        },
+        {
+            "id": "x-white-sneaker",
+            "name": "Everyday Sneakers · White",
+            "retailer": "32 Degrees",
+            "slot": "shoes",
+            "department": "Womenswear",
+            "price": 16.99,
+            "priceRetrievedAt": "2026-12-07",
+            "productUrl": "https://www.32degrees.com/products/womens-everyday-sneakers?variant=43467450351705",
+            "productUrlVerifiedAt": "2026-12-07",
+            "image": "/catalog/x-white-sneaker.webp",
+            "imageSource": "https://cdn.shopify.com/s/files/1/1326/1029/files/T6FLCS04RT_WHITE_0036.jpg?v=1782324521",
+            "colors": [
+                "White"
+            ],
+            "styles": [
+                "Minimalist",
+                "Streetwear",
+                "Classic"
+            ],
+            "arSupported": false,
+            "overlayAsset": null
+        }
+    ],
+    "recipes": [
+        {
+            "id": "weekday-basics",
+            "name": "Everyday Essentials",
+            "tagline": "Clean everyday layers with relaxed denim or twill.",
+            "department": "Womenswear",
+            "occasions": [
+                "Casual Outing",
+                "Work"
+            ],
+            "dressCodes": [
+                "Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-tee-white",
+                    "x-hm-shirt"
+                ],
+                [
+                    "x-denim-indigo",
+                    "x-twill-beige",
+                    "x-twill-olive"
+                ],
+                [
+                    "x-white-sneaker",
+                    "x-ballet-black",
+                    "x-allbirds-w"
+                ]
+            ]
+        },
+        {
+            "id": "city-weekend",
+            "name": "City Weekend",
+            "tagline": "Roomy shirts, wide legs and an easy pair of sneakers.",
+            "department": "Womenswear",
+            "occasions": [
+                "Casual Outing",
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual"
+            ],
+            "styles": [
+                "Trendy",
+                "Minimalist",
+                "Streetwear"
+            ],
+            "groups": [
+                [
+                    "x-hm-shirt-blue",
+                    "x-hm-oxford-alt",
+                    "x-tee-white"
+                ],
+                [
+                    "x-petal-cobalt-jean",
+                    "x-denim-indigo",
+                    "x-hm-wide-pant"
+                ],
+                [
+                    "x-white-sneaker",
+                    "x-allbirds-w",
+                    "p-sneakers"
+                ]
+            ]
+        },
+        {
+            "id": "city-utility",
+            "name": "City Utility",
+            "tagline": "Wide-leg denim and satin with a grounded sneaker or boot.",
+            "department": "Womenswear",
+            "occasions": [
+                "Casual Outing",
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Streetwear",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-hm-shirt-blue",
+                    "x-petal-mesh",
+                    "x-hm-shirt"
+                ],
+                [
+                    "x-petal-cobalt-jean",
+                    "x-petal-satin-pant"
+                ],
+                [
+                    "x-hm-chelsea",
+                    "x-allbirds-w"
+                ]
+            ]
+        },
+        {
+            "id": "weekend-earth",
+            "name": "Earth-Tone Weekend",
+            "tagline": "An airy top with soft twill and woven or suede shoes.",
+            "department": "Womenswear",
+            "occasions": [
+                "Casual Outing",
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual"
+            ],
+            "styles": [
+                "Bohemian"
+            ],
+            "groups": [
+                [
+                    "x-petal-mesh",
+                    "x-hm-peplum"
+                ],
+                [
+                    "x-twill-olive",
+                    "x-twill-beige"
+                ],
+                [
+                    "x-nisolo-gold",
+                    "x-rothys-tan",
+                    "x-birdies-latte"
+                ]
+            ]
+        },
+        {
+            "id": "easy-dress",
+            "name": "One-Piece Weekend",
+            "tagline": "A cotton or ribbed dress with flats, loafers or sneakers.",
+            "department": "Womenswear",
+            "occasions": [
+                "Casual Outing"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Bohemian",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-knit-dress",
+                    "x-hm-shirt-dress"
+                ],
+                [
+                    "x-ballet-beige",
+                    "x-white-sneaker",
+                    "x-birdies-latte"
+                ]
+            ]
+        },
+        {
+            "id": "creative-office",
+            "name": "Creative Studio",
+            "tagline": "A soft blouse and relaxed tailoring with a little color.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Trendy",
+                "Bohemian",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-peplum",
+                    "x-hm-oxford-alt",
+                    "x-ministry-w-shirt",
+                    "x-petal-mesh"
+                ],
+                [
+                    "x-hm-slacks-third",
+                    "x-hm-crease-pant",
+                    "x-hm-slacks-alt"
+                ],
+                [
+                    "x-rothys-red",
+                    "x-ballet-beige",
+                    "x-birdies-latte"
+                ]
+            ]
+        },
+        {
+            "id": "office-separates",
+            "name": "Modern Office",
+            "tagline": "A button-down, clean trousers and a polished flat.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Smart Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-oxford",
+                    "x-hm-shirt",
+                    "x-hm-oxford-alt"
+                ],
+                [
+                    "x-hm-slacks",
+                    "x-hm-slacks-alt",
+                    "x-hm-crease-pant"
+                ],
+                [
+                    "x-ballet-black",
+                    "x-rothys-black",
+                    "x-clarks-w-loafer"
+                ]
+            ]
+        },
+        {
+            "id": "studio-office",
+            "name": "Studio to Office",
+            "tagline": "A sculptural top and wide trousers create a simple, dressed-up silhouette.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Smart Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-hm-drape-blouse",
+                    "x-mm-navy-drape"
+                ],
+                [
+                    "x-hm-wide-pant",
+                    "x-hm-slacks-third"
+                ],
+                [
+                    "x-aerosoles-john",
+                    "x-clarks-w-loafer",
+                    "x-rothys-navy"
+                ]
+            ]
+        },
+        {
+            "id": "workwear-value",
+            "name": "First-Meeting Tailoring",
+            "tagline": "A structured dark blazer with office trousers and polished shoes.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-shirt",
+                    "x-hm-oxford",
+                    "x-hm-oxford-alt"
+                ],
+                [
+                    "x-hm-blazer-twill",
+                    "x-hm-blazer-double"
+                ],
+                [
+                    "x-hm-slacks",
+                    "x-hm-crease-pant"
+                ],
+                [
+                    "x-ballet-black",
+                    "x-hm-slingback-alt",
+                    "x-clarks-w-loafer"
+                ]
+            ]
+        },
+        {
+            "id": "workwear-skirt",
+            "name": "Soft Structure",
+            "tagline": "A sharp jacket and textured skirt with pointed flats.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Smart Casual",
+                "Business Formal"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-mm-navy-drape",
+                    "x-mm-ivory-tank"
+                ],
+                [
+                    "x-mm-wool-blazer"
+                ],
+                [
+                    "x-mm-wool-skirt"
+                ],
+                [
+                    "x-rothys-black",
+                    "x-rothys-navy",
+                    "x-clarks-w-loafer"
+                ]
+            ]
+        },
+        {
+            "id": "office-indigo",
+            "name": "Indigo Atelier",
+            "tagline": "An indigo merino suit with a silk or pink poplin top.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-ministry-w-shirt",
+                    "x-mm-ivory-tank"
+                ],
+                [
+                    "x-ministry-w-blazer"
+                ],
+                [
+                    "x-ministry-w-pants"
+                ],
+                [
+                    "x-rothys-black",
+                    "x-rothys-navy",
+                    "x-aerosoles-john"
+                ]
+            ]
+        },
+        {
+            "id": "office-dress",
+            "name": "Tailored Dress Edit",
+            "tagline": "A clean-lined office dress with a dress flat or loafer.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Smart Casual",
+                "Business Formal"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-mm-navy-dress",
+                    "x-mm-black-dress"
+                ],
+                [
+                    "x-rothys-navy",
+                    "x-clarks-w-loafer",
+                    "x-rothys-black"
+                ]
+            ]
+        },
+        {
+            "id": "party-separates",
+            "name": "House Party Edit",
+            "tagline": "A mesh or off-shoulder top with satin trousers or a fluid skirt.",
+            "department": "Womenswear",
+            "occasions": [
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Trendy",
+                "Bohemian",
+                "Streetwear"
+            ],
+            "groups": [
+                [
+                    "x-petal-mesh",
+                    "x-petal-pink",
+                    "x-hm-drape-blouse"
+                ],
+                [
+                    "x-petal-satin-pant",
+                    "x-petal-mesh-skirt"
+                ],
+                [
+                    "x-hm-slingback",
+                    "x-hm-chelsea",
+                    "x-sm-doretta"
+                ]
+            ]
+        },
+        {
+            "id": "party-dresses",
+            "name": "City Lights",
+            "tagline": "Sequins or a draped dress with a pointed heel.",
+            "department": "Womenswear",
+            "occasions": [
+                "Party"
+            ],
+            "dressCodes": [
+                "Smart Casual",
+                "Cocktail"
+            ],
+            "styles": [
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-hm-sequin-mini",
+                    "x-hm-drape-dress",
+                    "x-mm-metallic-dress"
+                ],
+                [
+                    "x-hm-slingback-alt",
+                    "x-aerosoles-eggnog",
+                    "x-sm-silver-shoe",
+                    "x-birdies-velvet"
+                ]
+            ]
+        },
+        {
+            "id": "party-dress-classic",
+            "name": "Cocktail Hour",
+            "tagline": "A satin or tailored dress with clean evening shoes.",
+            "department": "Womenswear",
+            "occasions": [
+                "Party"
+            ],
+            "dressCodes": [
+                "Cocktail"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-satin-dress",
+                    "x-mm-black-dress",
+                    "x-hm-pleat-dress"
+                ],
+                [
+                    "x-hm-satin-shoe",
+                    "x-hm-bow-slingback",
+                    "x-solenne-black",
+                    "x-rose-dress-shoe"
+                ]
+            ]
+        },
+        {
+            "id": "garden-dresses",
+            "name": "Garden Guest",
+            "tagline": "Printed dresses with comfortable flats or muted heels.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual",
+                "Cocktail"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-petal-printed-maxi",
+                    "x-petal-purple-midi",
+                    "x-hm-halter-dress"
+                ],
+                [
+                    "x-birdies-latte",
+                    "x-rothys-tan",
+                    "x-rose-dress-shoe",
+                    "x-hm-velvet-flat"
+                ]
+            ]
+        },
+        {
+            "id": "garden-separates",
+            "name": "Outdoor Celebration",
+            "tagline": "A swishy printed skirt or satin trouser with a soft top and dress shoes.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Smart Casual"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-petal-mesh",
+                    "x-petal-pink"
+                ],
+                [
+                    "x-petal-mesh-skirt",
+                    "x-petal-satin-pant"
+                ],
+                [
+                    "x-hm-slingback",
+                    "x-rose-dress-shoe",
+                    "x-sm-doretta"
+                ]
+            ]
+        },
+        {
+            "id": "wedding-evening",
+            "name": "Evening Guest",
+            "tagline": "Longer evening lines and a refined heel for a dressier reception.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Cocktail"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy",
+                "Minimalist"
+            ],
+            "groups": [
+                [
+                    "x-hm-satin-dress",
+                    "x-hm-rope-dress",
+                    "x-petal-red-maxi",
+                    "x-petal-black-maxi"
+                ],
+                [
+                    "x-hm-satin-shoe",
+                    "x-hm-slingback-alt",
+                    "x-solenne-black",
+                    "x-rose-dress-shoe"
+                ]
+            ]
+        },
+        {
+            "id": "wedding-suit",
+            "name": "Formal Guest Tailoring",
+            "tagline": "A matched indigo suit with a polished blouse and dress shoes.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Business Formal",
+                "Cocktail"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-ministry-w-shirt",
+                    "x-mm-ivory-tank"
+                ],
+                [
+                    "x-ministry-w-blazer"
+                ],
+                [
+                    "x-ministry-w-pants"
+                ],
+                [
+                    "x-hm-slingback-alt",
+                    "x-solenne-black"
+                ]
+            ]
+        },
+        {
+            "id": "black-tie-women",
+            "name": "Gala Eveningwear",
+            "tagline": "A full-length evening dress with dress shoes and understated jewelry.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding",
+                "Party",
+                "Work"
+            ],
+            "dressCodes": [
+                "Black Tie"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy",
+                "Minimalist"
+            ],
+            "groups": [
+                [
+                    "x-petal-red-maxi",
+                    "x-petal-black-maxi",
+                    "x-petal-lace-maxi"
+                ],
+                [
+                    "x-hm-satin-shoe",
+                    "x-solenne-black",
+                    "x-sm-silver-shoe"
+                ],
+                [
+                    "p-hoops"
+                ]
+            ]
+        },
+        {
+            "id": "black-tie-entry",
+            "name": "Gala Essentials",
+            "tagline": "A long black evening dress with satin or patent heels.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding",
+                "Party"
+            ],
+            "dressCodes": [
+                "Black Tie"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-petal-black-maxi",
+                    "x-petal-lace-maxi"
+                ],
+                [
+                    "x-hm-satin-shoe",
+                    "x-solenne-black"
+                ]
+            ]
+        },
+        {
+            "id": "wedding-dinner-shine",
+            "name": "Gallery Opening",
+            "tagline": "A draped top, tailored trousers and a light-catching jacket.",
+            "department": "Womenswear",
+            "occasions": [
+                "Party"
+            ],
+            "dressCodes": [
+                "Cocktail",
+                "Business Formal"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-hm-drape-blouse",
+                    "x-mm-navy-drape"
+                ],
+                [
+                    "x-hm-sequin-jacket"
+                ],
+                [
+                    "x-hm-wide-pant",
+                    "x-hm-crease-pant"
+                ],
+                [
+                    "x-hm-satin-shoe",
+                    "x-aerosoles-eggnog"
+                ]
+            ]
+        },
+        {
+            "id": "work-ten-minutes",
+            "name": "Easy Desk Days",
+            "tagline": "A breathable tee, easy trousers and an understated flat.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Casual"
+            ],
+            "styles": [
+                "Minimalist"
+            ],
+            "groups": [
+                [
+                    "x-tee-white"
+                ],
+                [
+                    "x-twill-beige",
+                    "x-hm-slacks-third",
+                    "x-hm-crease-pant"
+                ],
+                [
+                    "x-ballet-beige",
+                    "x-ballet-black"
+                ]
+            ]
+        },
+        {
+            "id": "river-walk",
+            "name": "Riverside Weekend",
+            "tagline": "Tonal tees or corduroy with straight pants and low-profile sneakers.",
+            "department": "Menswear",
+            "occasions": [
+                "Casual Outing",
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Trendy",
+                "Streetwear"
+            ],
+            "groups": [
+                [
+                    "x-tee-teal",
+                    "x-tee-white-men",
+                    "x-tee-navy",
+                    "x-hm-men-cord"
+                ],
+                [
+                    "x-active-jogger",
+                    "x-chino-olive",
+                    "m-denim"
+                ],
+                [
+                    "x-hm-men-sneaker",
+                    "x-hm-men-sneaker-alt",
+                    "m-low-sneaker"
+                ]
+            ]
+        },
+        {
+            "id": "weekend-polo",
+            "name": "Everyday Polo",
+            "tagline": "A knit polo and chinos with a clean sneaker or loafer.",
+            "department": "Menswear",
+            "occasions": [
+                "Casual Outing",
+                "Work"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-polo-navy"
+                ],
+                [
+                    "x-chino-black",
+                    "x-chino-olive",
+                    "x-dockers-gray"
+                ],
+                [
+                    "x-hm-men-sneaker",
+                    "x-hm-men-loafer",
+                    "x-clarks-men-casual"
+                ]
+            ]
+        },
+        {
+            "id": "warm-weather",
+            "name": "Warm-Weather Welcome",
+            "tagline": "A linen shirt and chino shorts for a genuinely casual invitation.",
+            "department": "Menswear",
+            "occasions": [
+                "Casual Outing",
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Casual"
+            ],
+            "styles": [
+                "Classic",
+                "Bohemian"
+            ],
+            "groups": [
+                [
+                    "x-faherty-linen",
+                    "x-hm-men-linen"
+                ],
+                [
+                    "x-tc-khaki-short",
+                    "x-tc-navy-short"
+                ],
+                [
+                    "x-hm-men-sneaker-alt",
+                    "x-nisolo-men"
+                ]
+            ]
+        },
+        {
+            "id": "weekend-bohemian",
+            "name": "Textured Weekend",
+            "tagline": "Linen and textured cotton with earthy trousers and slip-ons.",
+            "department": "Menswear",
+            "occasions": [
+                "Casual Outing",
+                "Party",
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-faherty-sage-linen",
+                    "x-taylor-oxford",
+                    "x-taylor-soil",
+                    "x-hm-men-linen"
+                ],
+                [
+                    "x-faherty-olive",
+                    "x-bonobos-chino",
+                    "x-chino-olive"
+                ],
+                [
+                    "x-nisolo-men",
+                    "x-hm-men-sneaker-alt",
+                    "x-grant-derby"
+                ]
+            ]
+        },
+        {
+            "id": "streetwear-layer",
+            "name": "Off-Duty Layers",
+            "tagline": "A boxy denim overshirt and dark casual pants with simple footwear.",
+            "department": "Menswear",
+            "occasions": [
+                "Casual Outing",
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Trendy",
+                "Streetwear"
+            ],
+            "groups": [
+                [
+                    "x-tee-teal",
+                    "x-tee-white-men",
+                    "m-black-tee"
+                ],
+                [
+                    "x-hm-men-overshirt"
+                ],
+                [
+                    "x-active-jogger",
+                    "m-denim"
+                ],
+                [
+                    "x-hm-men-sneaker",
+                    "m-low-sneaker",
+                    "x-hm-men-chelsea"
+                ]
+            ]
+        },
+        {
+            "id": "early-shift",
+            "name": "Early Shift",
+            "tagline": "Sharp cotton shirts and versatile chinos without a suit.",
+            "department": "Menswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-tc-oxford-white",
+                    "x-tc-oxford-blue",
+                    "x-tc-oxford-black",
+                    "x-hm-men-oxford",
+                    "x-hm-men-oxford-alt"
+                ],
+                [
+                    "x-chino-black",
+                    "x-dockers-gray",
+                    "x-bonobos-navy"
+                ],
+                [
+                    "x-hm-men-derby",
+                    "x-hm-men-loafer",
+                    "x-clarks-men-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "modern-workwear",
+            "name": "Textured Office",
+            "tagline": "Natural fabrics and restrained patterns with smart-casual shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Smart Casual"
+            ],
+            "styles": [
+                "Bohemian",
+                "Classic",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-taylor-oxford",
+                    "x-taylor-soil",
+                    "x-faherty-sage-linen"
+                ],
+                [
+                    "x-dockers-gray",
+                    "x-bonobos-navy",
+                    "x-faherty-olive"
+                ],
+                [
+                    "x-nisolo-men",
+                    "x-hm-men-loafer",
+                    "x-beckett-cognac"
+                ]
+            ]
+        },
+        {
+            "id": "work-tailoring-black",
+            "name": "Black Suit Rotation",
+            "tagline": "A matched black suit, white shirt and black lace-up shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-tc-oxford-white",
+                    "x-hm-men-oxford",
+                    "x-ministry-m-white-shirt"
+                ],
+                [
+                    "x-hm-men-black-blazer"
+                ],
+                [
+                    "x-hm-men-black-trouser"
+                ],
+                [
+                    "x-karako-oxford",
+                    "x-clarks-men-oxford",
+                    "x-beckett-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "work-tailoring-brown",
+            "name": "Earth-Tone Suiting",
+            "tagline": "A matched brown suit with a crisp shirt and real leather shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-tc-oxford-white",
+                    "x-tc-oxford-blue",
+                    "x-hm-men-iron-alt"
+                ],
+                [
+                    "x-hm-men-gray-blazer"
+                ],
+                [
+                    "x-hm-men-gray-trouser"
+                ],
+                [
+                    "x-clarks-men-oxford",
+                    "x-beckett-cognac"
+                ]
+            ]
+        },
+        {
+            "id": "work-luxe",
+            "name": "Merino Boardroom",
+            "tagline": "A matched merino suit with a poplin shirt and formal lace-ups.",
+            "department": "Menswear",
+            "occasions": [
+                "Work"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-ministry-m-white-shirt",
+                    "x-tc-oxford-white"
+                ],
+                [
+                    "x-ministry-m-jacket"
+                ],
+                [
+                    "x-ministry-m-pants"
+                ],
+                [
+                    "x-beckett-oxford",
+                    "x-grant-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "evening-luxe",
+            "name": "Merino After Dark",
+            "tagline": "A black merino suit with a clean shirt and polished Oxfords.",
+            "department": "Menswear",
+            "occasions": [
+                "Party",
+                "Wedding",
+                "Work"
+            ],
+            "dressCodes": [
+                "Cocktail"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-ministry-m-white-shirt",
+                    "x-tc-oxford-black"
+                ],
+                [
+                    "x-ministry-m-black-blazer"
+                ],
+                [
+                    "x-ministry-m-black-pants"
+                ],
+                [
+                    "x-beckett-oxford",
+                    "x-grant-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "club-edit",
+            "name": "Night Market",
+            "tagline": "A dark shirt and textured trousers with boots or sneakers.",
+            "department": "Menswear",
+            "occasions": [
+                "Party"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Trendy",
+                "Streetwear"
+            ],
+            "groups": [
+                [
+                    "x-tc-oxford-black",
+                    "x-hm-men-cord",
+                    "m-black-tee"
+                ],
+                [
+                    "x-hm-men-velvet-trouser",
+                    "x-chino-black",
+                    "m-denim"
+                ],
+                [
+                    "x-hm-men-chelsea",
+                    "x-hm-men-sneaker",
+                    "m-low-sneaker"
+                ]
+            ]
+        },
+        {
+            "id": "cocktail-velvet",
+            "name": "Velvet Dinner",
+            "tagline": "Velvet trousers and a dark or crisp white shirt with dress shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Party"
+            ],
+            "dressCodes": [
+                "Cocktail"
+            ],
+            "styles": [
+                "Trendy",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-men-iron",
+                    "x-hm-men-oxford",
+                    "x-tc-oxford-black"
+                ],
+                [
+                    "x-hm-men-velvet-trouser"
+                ],
+                [
+                    "x-hm-men-derby",
+                    "x-karako-oxford",
+                    "x-beckett-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "cocktail-suit",
+            "name": "Cocktail Suiting",
+            "tagline": "An understated matched black suit with a crisp shirt and dress shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Party",
+                "Wedding",
+                "Work"
+            ],
+            "dressCodes": [
+                "Cocktail"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-tc-oxford-white",
+                    "x-hm-men-iron-alt"
+                ],
+                [
+                    "x-hm-men-black-blazer"
+                ],
+                [
+                    "x-hm-men-black-trouser"
+                ],
+                [
+                    "x-hm-men-derby",
+                    "x-karako-oxford",
+                    "x-clarks-men-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "modern-guest",
+            "name": "Wedding Guest Tailoring",
+            "tagline": "A dress shirt or linen shirt with clean trousers and dress shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Smart Casual",
+                "Cocktail"
+            ],
+            "styles": [
+                "Classic",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-tc-oxford-white",
+                    "x-tc-oxford-blue",
+                    "x-faherty-linen"
+                ],
+                [
+                    "x-hm-men-navy-trouser",
+                    "x-bonobos-navy"
+                ],
+                [
+                    "x-hm-men-loafer",
+                    "x-clarks-men-oxford",
+                    "x-beckett-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "ceremony-tailoring",
+            "name": "Ceremony Suit",
+            "tagline": "A matched black suit with a crisp shirt and black shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Business Formal",
+                "Cocktail"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-men-oxford",
+                    "x-tc-oxford-white"
+                ],
+                [
+                    "x-hm-men-black-blazer"
+                ],
+                [
+                    "x-hm-men-black-trouser"
+                ],
+                [
+                    "x-karako-oxford",
+                    "x-grant-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "relaxed-reception",
+            "name": "Relaxed Reception",
+            "tagline": "A colored shirt with straight-leg trousers and simple shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Casual",
+                "Smart Casual"
+            ],
+            "styles": [
+                "Streetwear",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-hm-men-cord",
+                    "x-tc-oxford-blue",
+                    "x-faherty-linen"
+                ],
+                [
+                    "x-chino-black",
+                    "x-bonobos-navy"
+                ],
+                [
+                    "x-hm-men-sneaker",
+                    "x-hm-men-chelsea",
+                    "x-clarks-men-casual"
+                ]
+            ]
+        },
+        {
+            "id": "tuxedo-black",
+            "name": "Classic Black Tie",
+            "tagline": "A matching tuxedo, formal shirt, silk bow tie and polished black lace-ups.",
+            "department": "Menswear",
+            "occasions": [
+                "Party",
+                "Wedding",
+                "Work"
+            ],
+            "dressCodes": [
+                "Black Tie"
+            ],
+            "styles": [
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-suitshop-tux-shirt"
+                ],
+                [
+                    "m-tux-jacket"
+                ],
+                [
+                    "x-suitshop-tux-pants"
+                ],
+                [
+                    "x-karako-oxford",
+                    "x-clarks-men-oxford",
+                    "x-beckett-oxford",
+                    "x-grant-oxford"
+                ],
+                [
+                    "x-suitshop-bow"
+                ]
+            ]
+        },
+        {
+            "id": "after-hours-office",
+            "name": "After-Work Event",
+            "tagline": "A draped cocktail dress with pointed evening shoes.",
+            "department": "Womenswear",
+            "occasions": [
+                "Work",
+                "Party"
+            ],
+            "dressCodes": [
+                "Cocktail"
+            ],
+            "styles": [
+                "Minimalist",
+                "Trendy",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-drape-dress",
+                    "x-mm-metallic-dress",
+                    "x-petal-black-maxi"
+                ],
+                [
+                    "x-hm-satin-shoe",
+                    "x-sm-silver-shoe",
+                    "x-aerosoles-eggnog"
+                ]
+            ]
+        },
+        {
+            "id": "studio-wedding-tailoring",
+            "name": "Reception Separates",
+            "tagline": "A structured jacket and tailored trousers with a sharp flat or heel.",
+            "department": "Womenswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Trendy",
+                "Minimalist",
+                "Classic"
+            ],
+            "groups": [
+                [
+                    "x-hm-oxford-alt",
+                    "x-hm-drape-blouse"
+                ],
+                [
+                    "x-hm-jacket-collar",
+                    "x-hm-blazer-twill-alt"
+                ],
+                [
+                    "x-hm-slacks",
+                    "x-hm-slacks-third"
+                ],
+                [
+                    "x-hm-slingback-alt",
+                    "x-rothys-black"
+                ]
+            ]
+        },
+        {
+            "id": "atelier-print",
+            "name": "Printed Atelier Dress",
+            "tagline": "A flowing printed jersey dress with shoes in warm tones.",
+            "department": "Womenswear",
+            "occasions": [
+                "Casual Outing",
+                "Work"
+            ],
+            "dressCodes": [
+                "Smart Casual"
+            ],
+            "styles": [
+                "Bohemian",
+                "Trendy"
+            ],
+            "groups": [
+                [
+                    "x-mm-print-dress"
+                ],
+                [
+                    "x-rothys-tan",
+                    "x-nisolo-gold",
+                    "x-birdies-latte"
+                ]
+            ]
+        },
+        {
+            "id": "navy-office",
+            "name": "Evening Office Suit",
+            "tagline": "A dark blue suit with a crisp Oxford and black dress shoes.",
+            "department": "Menswear",
+            "occasions": [
+                "Work",
+                "Party"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "groups": [
+                [
+                    "x-hm-men-oxford",
+                    "x-tc-oxford-white"
+                ],
+                [
+                    "x-hm-men-navy-blazer"
+                ],
+                [
+                    "x-hm-men-navy-trouser"
+                ],
+                [
+                    "x-karako-oxford",
+                    "x-clarks-men-oxford"
+                ]
+            ]
+        },
+        {
+            "id": "navy-guest-luxe",
+            "name": "Merino Ceremony Suit",
+            "tagline": "A matched navy merino suit with formal shoes and a crisp white shirt.",
+            "department": "Menswear",
+            "occasions": [
+                "Wedding"
+            ],
+            "dressCodes": [
+                "Business Formal"
+            ],
+            "styles": [
+                "Classic",
+                "Minimalist"
+            ],
+            "groups": [
+                [
+                    "x-ministry-m-white-shirt"
+                ],
+                [
+                    "x-ministry-m-jacket"
+                ],
+                [
+                    "x-ministry-m-pants"
+                ],
+                [
+                    "x-beckett-oxford",
+                    "x-grant-oxford"
+                ]
+            ]
+        }
+    ]
+}

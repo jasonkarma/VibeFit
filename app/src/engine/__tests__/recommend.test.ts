@@ -32,7 +32,15 @@ describe('charter acceptance: 10 predefined scenarios', () => {
 
             for (const entry of result.outfits) {
                 // Every suggestion must be structurally usable.
-                expect(entry.items.length).toBeGreaterThanOrEqual(3);
+                const slots = entry.items.map((item) => item.slot);
+                expect(slots).toContain('shoes');
+                if (slots.includes('dress')) {
+                    expect(slots).not.toContain('top');
+                    expect(slots).not.toContain('bottom');
+                } else {
+                    expect(slots).toContain('top');
+                    expect(slots).toContain('bottom');
+                }
                 expect(entry.outfit.occasions).toContain(scenario.occasion);
                 expect(entry.outfit.dressCodes).toContain(scenario.dressCode);
                 if (scenario.styles.length > 0) {

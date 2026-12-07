@@ -182,9 +182,13 @@ export function computeRelaxOptions(
             );
         }
 
-        // Last resort: also step the dress code, which is the constraint users are
-        // most often flexible about once they see nothing matches.
-        for (const candidate of adjacentDressCodes(prefs.dressCode)) {
+        // An adjacent dress code can also be missing (for example, Cocktail
+        // and Black Tie for a casual outing). Search by distance, never change
+        // the occasion or department, and describe the change before applying it.
+        const alternatives = DRESS_CODES
+            .filter((code) => code !== prefs.dressCode)
+            .sort((a, b) => formalityGap(a, prefs.dressCode!) - formalityGap(b, prefs.dressCode!));
+        for (const candidate of alternatives) {
             const loosest: UserPreferences = {
                 ...prefs,
                 ...dropStyleAndColor,
@@ -192,17 +196,18 @@ export function computeRelaxOptions(
             };
             const cheapestLoose = cheapestMatchingTotal(loosest, catalog);
             if (cheapestLoose === null) continue;
-            const raised = Math.ceil(cheapestLoose);
+            const budget = Math.max(prefs.budget ?? 0, Math.ceil(cheapestLoose));
+            const needsRaise = budget > (prefs.budget ?? 0);
             candidates.push(
                 buildCandidate(
                     `widest-${candidate}`,
-                    `Try ${candidate} at ${formatUsd(raised)}`,
-                    (count) => `Show ${pluralize(count, 'outfit')} with every filter relaxed`,
+                    needsRaise ? `Try ${candidate} at ${formatUsd(budget)}` : `Try ${candidate}`,
+                    (count) => `Show ${pluralize(count, 'outfit')} across all styles, colors, and shops`,
                     {
                         ...dropStyleAndColor,
                         dressCode: candidate,
-                        budget: raised,
-                        budgetInput: String(raised),
+                        budget,
+                        budgetInput: String(budget),
                     },
                     7,
                     prefs,
@@ -274,8 +279,7 @@ function wantsSpecificColor(prefs: UserPreferences): boolean {
  * display", and the top-slot rule would otherwise understate the answer.
  */
 function countMatches(prefs: UserPreferences, catalog: Catalog): number {
-    const result = recommendOutfits(prefs, catalog, { limit: 99, skipDiversity: true });
-    return result.outfits.length;
+    return recommendOutfits(prefs, catalog, { limit: 0, skipDiversity: true }).diagnostics.retailer;
 }
 
 /**
@@ -285,13 +289,14 @@ function countMatches(prefs: UserPreferences, catalog: Catalog): number {
 function cheapestMatchingTotal(prefs: UserPreferences, catalog: Catalog): number | null {
     const unconstrainedBudget: UserPreferences = { ...prefs, budget: null, budgetInput: '' };
     const result = recommendOutfits(unconstrainedBudget, catalog, {
-        limit: 99,
+        limit: Infinity,
         skipDiversity: true,
     });
 
     if (result.outfits.length === 0) return null;
 
-    const totals = result.outfits.map((entry) => entry.knownTotal).filter((total) => total > 0);
+    const totals = result.outfits.filter((entry) => entry.priceComplete)
+        .map((entry) => entry.knownTotal).filter((total) => total > 0);
     if (totals.length === 0) return null;
 
     const cheapest = Math.min(...totals);

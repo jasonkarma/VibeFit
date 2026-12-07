@@ -43,8 +43,8 @@ export function EmptyState({
 
             <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-obsidian-400">
                 {tightest
-                    ? `Your ${tightest} is doing most of the filtering. Loosen one thing and there are outfits to show.`
-                    : 'Your combination is a little too narrow for the curated catalog. Loosen one thing and there are outfits to show.'}
+                    ? `Your ${tightest} narrows the options the most. Try one of the suggested changes or edit your preferences.`
+                    : 'No outfit meets this combination. Try one of the suggested changes or edit your preferences.'}
             </p>
 
             {relaxOptions.length > 0 && (

@@ -1,11 +1,6 @@
 #!/usr/bin/env node
-import { readFile } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
-import { dirname, resolve } from 'node:path';
 import { classifyPage } from './audit-page.mjs';
-
-const here = dirname(fileURLToPath(import.meta.url));
-const catalogPath = resolve(here, '../src/data/catalog.json');
+import { readCatalogProducts } from './catalog-products.mjs';
 
 const TIMEOUT_MS = 20_000;
 const BROWSER_UA =
@@ -75,10 +70,9 @@ async function probe(url) {
 }
 
 async function main() {
-    const raw = JSON.parse(await readFile(catalogPath, 'utf8'));
-    const products = raw.products ?? [];
+    const { products, version } = await readCatalogProducts(process.argv[2]);
 
-    console.log(`VibeFit link audit — catalog ${raw.version}, ${products.length} products\n`);
+    console.log(`VibeFit link audit — catalog ${version}, ${products.length} products\n`);
 
     const queue = [...products];
 

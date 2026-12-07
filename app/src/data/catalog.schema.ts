@@ -37,6 +37,7 @@ export const productSchema = z.object({
     colors: z.array(colorSchema).min(1),
     styles: z.array(styleSchema).min(1),
     image: z.string().nullable(),
+    imageSource: z.string().url().optional(),
     arSupported: z.boolean(),
     overlayAsset: z.string().nullable(),
     photoOverlayAsset: z.string().trim().min(1).optional(),
@@ -56,7 +57,7 @@ export const outfitSchema = z.object({
     dressCodes: z.array(dressCodeSchema).min(1),
     styles: z.array(styleSchema).min(1),
     colors: z.array(colorSchema).min(1),
-    itemIds: z.array(z.string()).min(3),
+    itemIds: z.array(z.string()).min(2),
     heroImage: z.string().nullable(),
 });
 
@@ -69,16 +70,25 @@ export const catalogSchema = z.object({
 
 export type CatalogInput = z.input<typeof catalogSchema>;
 
+export const outfitRecipeSchema = outfitSchema.omit({
+    colors: true,
+    itemIds: true,
+    heroImage: true,
+}).extend({
+    /** Choose one item from each group. Alternatives in a group share a slot. */
+    groups: z.array(z.array(z.string().min(1)).min(1)).min(2),
+});
+
 /**
  * Structural checks the schema cannot express. Returns a list of problems so
  * the test suite can assert the seed data is demo-ready.
  */
 export function validateCatalogIntegrity(input: CatalogInput): string[] {
     const problems: string[] = [];
-    const productIds = new Set(input.products.map((p) => p.id));
+    const productsById = new Map(input.products.map((p) => [p.id, p]));
 
     // Duplicate product ids would silently shadow each other in lookup maps.
-    if (productIds.size !== input.products.length) {
+    if (productsById.size !== input.products.length) {
         problems.push('Duplicate product ids found in catalog.');
     }
 
@@ -108,21 +118,19 @@ export function validateCatalogIntegrity(input: CatalogInput): string[] {
 
     for (const outfit of input.outfits) {
         const items = outfit.itemIds
-            .map((id) => input.products.find((p) => p.id === id))
+            .map((id) => productsById.get(id))
             .filter((product): product is NonNullable<typeof product> => Boolean(product));
 
         for (const itemId of outfit.itemIds) {
-            if (!productIds.has(itemId)) {
+            if (!productsById.has(itemId)) {
                 problems.push(`Outfit "${outfit.id}" references unknown product "${itemId}".`);
             }
         }
 
-        // An outfit needs at least a top, a bottom, and shoes to be wearable.
-        const slots = items.map((item) => item.slot);
-        for (const required of ['top', 'bottom', 'shoes'] as const) {
-            if (!slots.includes(required)) {
-                problems.push(`Outfit "${outfit.id}" is missing a ${required}.`);
-            }
+        const slots = new Set(items.map((item) => item.slot));
+        if (!slots.has('shoes')) problems.push(`Outfit "${outfit.id}" is missing shoes.`);
+        if (slots.has('dress') ? slots.has('top') || slots.has('bottom') : !slots.has('top') || !slots.has('bottom')) {
+            problems.push(`Outfit "${outfit.id}" must include a dress or both a top and a bottom.`);
         }
 
         /*

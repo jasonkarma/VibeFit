@@ -65,7 +65,7 @@ export const COLOR_SWATCHES: Record<ColorOption, string> = {
     Colorful: 'linear-gradient(135deg,#E5C158,#A855F7 55%,#34D399)',
 };
 
-export const SLOTS = ['top', 'layer', 'bottom', 'shoes', 'accessory'] as const;
+export const SLOTS = ['top', 'dress', 'layer', 'bottom', 'shoes', 'accessory'] as const;
 export type Slot = (typeof SLOTS)[number];
 
 /**
@@ -97,26 +97,47 @@ export const DEFAULT_DEPARTMENT: Department = 'All';
  */
 export const RETAILERS = [
     '& Other Stories',
+    '32 Degrees',
+    'Aerosoles',
+    'Allbirds',
     'ARKET',
     'Banana Republic',
+    'Beckett Simonon',
+    'Birdies',
+    'Bonobos',
+    'Clarks',
     'COS',
     'Dickies',
+    'Dockers',
     'Everlane',
+    'Faherty',
     'G.H. Bass',
+    'Grant Stone',
+    'H&M',
     'J.Crew',
+    'Karako Suits',
+    'Kotn',
     "Levi's",
+    'M.M.LaFleur',
     'Mango',
     'Massimo Dutti',
     'Mejuri',
+    'Ministry of Supply',
+    'Nisolo',
     'Nordstrom',
     'Old Navy',
+    'Petal & Pup',
     'Reformation',
+    'Rothy’s',
     'Sam Edelman',
+    'Steve Madden',
     'SuitShop',
     'Suitsupply',
+    'Taylor Stitch',
     'Theory',
     'Thursday Boot Company',
     'Timex',
+    'True Classic',
     'Uniqlo',
     'Vans',
     'Weekday',
@@ -127,6 +148,7 @@ export type Retailer = (typeof RETAILERS)[number];
 /** Human labels for garment slots, used in detail views and reason strings. */
 export const SLOT_LABELS: Record<Slot, string> = {
     top: 'Top',
+    dress: 'Dress',
     layer: 'Jacket / Layer',
     bottom: 'Bottom',
     shoes: 'Footwear',
@@ -156,6 +178,8 @@ export interface Product {
      * clearly labelled prototype visual instead of a broken image.
      */
     image: string | null;
+    /** Retailer source for a bundled product photo. */
+    imageSource?: string;
     /** Sprint 2 AR scope: only these garments get a try-on overlay. */
     arSupported: boolean;
     overlayAsset: string | null;

@@ -30,16 +30,19 @@ interface Candidate {
 
 export interface RecommendOptions {
     limit?: number;
-    /** Disable the "no two results share a top" rule. Used by relax counting. */
+    /** Skip merchandising diversity for diagnostics or cheapest-match searches. */
     skipDiversity?: boolean;
 }
+
+export const RECOMMENDATION_PAGE_SIZE = 6;
+export const MAX_BROWSE_RESULTS = 36;
 
 export function recommendOutfits(
     prefs: UserPreferences,
     catalog: Catalog,
     options: RecommendOptions = {},
 ): RecommendResult {
-    const { limit = 6, skipDiversity = false } = options;
+    const { limit = RECOMMENDATION_PAGE_SIZE, skipDiversity = false } = options;
 
     const productMap = new Map(catalog.products.map((p) => [p.id, p]));
     const emptyDiagnostics: FilterDiagnostics = {
@@ -157,7 +160,17 @@ export function recommendOutfits(
 
     candidates.sort(compareRanked);
 
-    const selected = skipDiversity ? candidates : applyDiversity(candidates, limit);
+    // Two styling recipes can describe the same cart. Show it once for this
+    // search, keeping the metadata from the better match.
+    const seen = new Set<string>();
+    const unique = candidates.filter(({ outfit }) => {
+        const signature = [...outfit.itemIds].sort().join('|');
+        if (seen.has(signature)) return false;
+        seen.add(signature);
+        return true;
+    });
+    diagnostics.retailer = unique.length;
+    const selected = skipDiversity ? unique : applyDiversity(unique, limit);
 
     return {
         outfits: selected.slice(0, limit).map(toRankedOutfit),
@@ -166,33 +179,43 @@ export function recommendOutfits(
 }
 
 /**
- * Diversity pass: no two recommendations may share the same top garment.
- *
- * Without this, a single popular tee anchors several ranked outfits and the
- * result grid looks like the same look repeated — which would undercut
- * acceptance criterion 8.3 ("each suggestion is identifiable as a distinct
- * outfit") in spirit even while satisfying it by id.
+ * Give the best match the first slot, then spread the results across lead
+ * garments, shops, and price bands. This only reorders eligible outfits. A
+ * higher-priced look never gets to bypass the user's budget or other filters.
  */
 function applyDiversity(candidates: Candidate[], limit: number): Candidate[] {
+    const pool = candidates.map((candidate) => {
+        const lead = candidate.items.find((item) => item.slot === 'top' || item.slot === 'dress');
+        const { knownTotal, priceComplete } = candidate;
+        const priceBand = !priceComplete ? -1 : knownTotal < 100 ? 0 : knownTotal < 200 ? 1 : knownTotal < 350 ? 2 : 3;
+        return { candidate, key: lead?.id ?? candidate.outfit.id, retailer: lead?.retailer ?? '', priceBand };
+    });
     const chosen: Candidate[] = [];
-    const usedTops = new Set<string>();
+    const garmentCounts = new Map<string, number>();
+    const shopCounts = new Map<string, number>();
+    const bandCounts = new Map<number, number>();
 
-    for (const candidate of candidates) {
-        const top = candidate.items.find((item) => item.slot === 'top');
-        const topKey = top?.id ?? candidate.outfit.id;
-        if (usedTops.has(topKey)) continue;
-        usedTops.add(topKey);
-        chosen.push(candidate);
-        if (chosen.length >= limit) break;
-    }
-
-    // If diversity starved the result set, top up from the remaining ranked list.
-    if (chosen.length < limit) {
-        for (const candidate of candidates) {
-            if (chosen.includes(candidate)) continue;
-            chosen.push(candidate);
-            if (chosen.length >= limit) break;
+    while (chosen.length < limit && pool.length > 0) {
+        let bestIndex = 0;
+        let bestScore = -Infinity;
+        let fewestSameGarment = Infinity;
+        for (let i = 0; i < pool.length; i++) {
+            const { candidate, key, retailer, priceBand } = pool[i];
+            const repeats = garmentCounts.get(key) ?? 0;
+            const score = candidate.score
+                - 9 * Math.min(shopCounts.get(retailer) ?? 0, 3)
+                - 7 * Math.min(bandCounts.get(priceBand) ?? 0, 3);
+            if (repeats < fewestSameGarment || (repeats === fewestSameGarment && score > bestScore)) {
+                fewestSameGarment = repeats;
+                bestScore = score;
+                bestIndex = i;
+            }
         }
+        const [{ candidate, key, retailer, priceBand }] = pool.splice(bestIndex, 1);
+        garmentCounts.set(key, (garmentCounts.get(key) ?? 0) + 1);
+        shopCounts.set(retailer, (shopCounts.get(retailer) ?? 0) + 1);
+        bandCounts.set(priceBand, (bandCounts.get(priceBand) ?? 0) + 1);
+        chosen.push(candidate);
     }
 
     return chosen;

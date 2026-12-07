@@ -119,6 +119,12 @@ export function PreviewPage({ fromSaved = false }: { fromSaved?: boolean }) {
                     </h1>
                 </header>
 
+                {!arAvailable && (
+                    <p className="mb-4 text-sm text-obsidian-400">
+                        This outfit has a photo preview. None of its pieces support camera try-on.
+                    </p>
+                )}
+
                 {/* Tabs */}
                 <div
                     role="tablist"

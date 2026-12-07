@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useEffect, useMemo } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { ArrowLeft, Camera, TriangleAlert } from 'lucide-react';
+import { ArrowLeft, Camera, Images, TriangleAlert } from 'lucide-react';
 import type { RankedOutfit } from '@/types/domain';
 import { catalog } from '@/data/catalog';
 import { rankedOutfitById } from '@/engine/lookup';
@@ -114,16 +114,14 @@ export function OutfitDetailPage({ fromSaved = false }: { fromSaved?: boolean })
                     {backLabel}
                 </button>
 
-                {canPreviewAr && (
-                    <button
-                        type="button"
-                        onClick={() => navigate(`${backPath}/${outfit.id}/preview`)}
-                        className="inline-flex items-center gap-1.5 rounded-pill border border-violet/40 bg-violet/15 px-4 py-2 font-sans text-[0.8125rem] font-medium text-violet transition-colors hover:bg-violet/25 hover:text-white"
-                    >
-                        <Camera className="h-3.5 w-3.5" aria-hidden="true" />
-                        Preview &amp; AR Try-On
-                    </button>
-                )}
+                <button
+                    type="button"
+                    onClick={() => navigate(`${backPath}/${outfit.id}/preview`)}
+                    className="inline-flex items-center gap-1.5 rounded-pill border border-violet/40 bg-violet/15 px-4 py-2 font-sans text-[0.8125rem] font-medium text-violet transition-colors hover:bg-violet/25 hover:text-white"
+                >
+                    {canPreviewAr ? <Camera className="h-3.5 w-3.5" aria-hidden="true" /> : <Images className="h-3.5 w-3.5" aria-hidden="true" />}
+                    {canPreviewAr ? 'Preview & AR Try-On' : 'Preview outfit photos'}
+                </button>
             </div>
 
             {/* Header (AC 6.2) */}

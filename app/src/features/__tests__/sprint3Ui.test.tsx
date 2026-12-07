@@ -72,7 +72,7 @@ describe('department selector (Sprint 3)', () => {
         const buttons = within(group).getAllByRole('button');
         expect(buttons).toHaveLength(3);
 
-        expect(screen.getByRole('button', { name: /^All/i })).toHaveAttribute(
+        expect(within(group).getByRole('button', { name: /^All/i })).toHaveAttribute(
             'aria-pressed',
             'true',
         );
@@ -256,6 +256,7 @@ describe('garment imagery on result cards (Sprint 3)', () => {
                 budgetInput: '300',
                 budget: 300,
                 department: 'Womenswear',
+                preferredRetailers: ['G.H. Bass'],
             },
         });
         usePreferencesStore.getState().generate();
@@ -289,6 +290,7 @@ it('shows the photographed wedding outfits and opens camera try-on without an ex
             budgetInput: '456',
             budget: 456,
             styles: ['Trendy'],
+            preferredRetailers: ['Everlane'],
         },
     });
     usePreferencesStore.getState().generate();

@@ -1,5 +1,7 @@
 import rawCatalog from './catalog.json';
-import { catalogSchema, validateCatalogIntegrity, type CatalogInput } from './catalog.schema';
+import expansion from './retailExpansion.json';
+import { catalogSchema, outfitRecipeSchema, validateCatalogIntegrity } from './catalog.schema';
+import { expandOutfits } from './expandOutfits';
 import type { Catalog, Product } from '@/types/domain';
 
 /**
@@ -10,7 +12,12 @@ import type { Catalog, Product } from '@/types/domain';
  * the correct trade.
  */
 function loadCatalog(): Catalog {
-    const parsed = catalogSchema.safeParse(rawCatalog);
+    const parsed = catalogSchema.safeParse({
+        ...rawCatalog,
+        version: expansion.version,
+        priceRetrievedAt: expansion.priceRetrievedAt,
+        products: [...rawCatalog.products, ...expansion.products],
+    });
 
     if (!parsed.success) {
         const detail = parsed.error.issues
@@ -19,12 +26,17 @@ function loadCatalog(): Catalog {
         throw new Error(`Invalid catalog.json — ${detail}`);
     }
 
-    const problems = validateCatalogIntegrity(parsed.data as CatalogInput);
+    const recipes = outfitRecipeSchema.array().parse(expansion.recipes);
+    const merged: Catalog = {
+        ...parsed.data,
+        outfits: [...parsed.data.outfits, ...expandOutfits(recipes, parsed.data.products)],
+    };
+    const problems = validateCatalogIntegrity(merged);
     if (problems.length > 0) {
         throw new Error(`Catalog integrity failed — ${problems.join(' ')}`);
     }
 
-    return parsed.data as Catalog;
+    return merged;
 }
 
 export const catalog: Catalog = loadCatalog();

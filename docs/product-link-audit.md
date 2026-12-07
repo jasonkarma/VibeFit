@@ -46,6 +46,24 @@ demo scenarios use updated budget values to reflect the new listings.
 The catalog uses price snapshots. A link verification records product identity
 and does not measure future availability.
 
+## Catalog 1.6.0 retail expansion
+
+On December 7, 2026, the expansion added 128 products and brought the combined
+catalog to 185 products from 29 retailers. New rows carry the exact product
+page, the source URL for the bundled retailer photo, and the USD price date.
+The new rows were sourced from the retailers' own pages and product metadata.
+For separate Shopify color variants, the photograph is tied to that color and
+the link includes a variant ID. All 18 such links retained the requested
+variant and returned HTTP 200 in a separate check. Prices, size availability,
+and listings can change after a snapshot.
+
+The 46 curated recipes expand to 639 new outfit records. A few recipes can
+yield the same items for different requests. Recommendations show a matching
+cart only once. The full catalog includes complete outfits from $21.98 to
+$1,382 before shipping and tax. The test matrix covers 34 occasion, dress-code,
+and department pairs. It also checks specific budget, color, style and retailer
+filters, and verifies fallback suggestions for combinations without matches.
+
 ## Run the audit
 
 From `app/`, run `npm run audit:links` for HTTP screening. Run `CHROME_PATH=/usr/bin/chromium node scripts/audit-links-browser.mjs` for a rendered audit on a Linux machine with Chromium. A product ID argument runs a single check without overwriting the full report.

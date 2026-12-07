@@ -56,8 +56,26 @@ public/ar/       five hand-authored SVG garment overlays
   Items without either destination show **Link Unavailable**.
 - **Camera is consent-gated.** `getUserMedia` is only reachable through the consent
   card. Video is never recorded, stored, or uploaded; tracks are stopped on unmount.
-- **Catalog media.** All 57 products in the current catalog have matching
-  retailer photos. Missing or failed image loads use illustrative fallbacks.
+- **Catalog media.** The app bundles product photography for the original
+  catalog and retail expansion. Missing or failed loads use labeled fallbacks.
+
+## Expanded retailer catalog
+
+The December 7 expansion adds 128 products to the original 57, with 29 shops
+across the combined catalog. Each addition has a direct product link, a USD
+price snapshot, a bundled WebP, and an `imageSource` from the retailer.
+
+`src/data/retailExpansion.json` also defines approved outfit recipes. Every
+group contains interchangeable garments for one slot, so a recipe can generate
+multiple complete looks without mixing incompatible pieces. The generated ID
+uses the recipe and item IDs, keeping saved outfits and deep links independent
+of result order. For new recipes, use a dress or a top and bottom, plus shoes.
+
+Results show six outfits initially and offer **Show more outfits**, up to 36
+ranked matches. Matching still respects the chosen budget, occasion, dress
+code, department, style, color and retailers. When there is no exact match,
+the app offers explicit changes to the filters. A photo preview is available
+for all outfits, with camera try-on only on supported pieces.
 
 Design and motion rules live in [`../plans/sprint-1-plan.md`](../plans/sprint-1-plan.md);
 Sprint 2 architecture and decisions in

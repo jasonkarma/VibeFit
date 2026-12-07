@@ -102,6 +102,8 @@ function SlotPath({ slot }: { slot: Slot }) {
                     <path d="M24 14 Q32 22 40 14" />
                 </>
             );
+        case 'dress':
+            return <path d="M20 9 L27 9 Q32 17 37 9 L44 9 L40 27 L51 55 Q32 60 13 55 L24 27 Z" />;
         case 'layer':
             return (
                 <>

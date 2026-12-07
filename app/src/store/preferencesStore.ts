@@ -14,7 +14,7 @@ import type {
 } from '@/types/domain';
 import { DEFAULT_DEPARTMENT, EMPTY_PREFERENCES, NO_COLOR_PREFERENCE } from '@/types/domain';
 import { catalog, getProduct } from '@/data/catalog';
-import { recommendOutfits } from '@/engine/recommend';
+import { MAX_BROWSE_RESULTS, RECOMMENDATION_PAGE_SIZE, recommendOutfits } from '@/engine/recommend';
 import { computeRelaxOptions } from '@/engine/relax';
 import { validateBudget, validatePreferences, hasErrors } from '@/features/preferences/validation';
 import { rankOutfitsWithAi, type AiStatus, getAiStatus } from '@/services/aiStylist';
@@ -36,6 +36,7 @@ export interface PreferenceState {
     /** Errors are only revealed after a submit attempt or an explicit blur. */
     hasSubmitted: boolean;
     results: RankedOutfit[];
+    visibleResultCount: number;
     resultDiagnostics: FilterDiagnostics | null;
     lastGeneratedAt: number | null;
     chatLog: ChatTurn[];
@@ -74,6 +75,7 @@ export interface PreferenceState {
 
     // --- recommendation lifecycle ---
     generate: () => void;
+    showMoreResults: () => void;
     /** Regenerate in place after a preference change, if results already exist. */
     refreshIfGenerated: () => void;
     /** Ask the live model to rank/reason over the current results. Local-safe. */
@@ -105,6 +107,7 @@ export const usePreferencesStore = create<PreferenceState>()(
             errors: {},
             hasSubmitted: false,
             results: [],
+            visibleResultCount: RECOMMENDATION_PAGE_SIZE,
             resultDiagnostics: null,
             lastGeneratedAt: null,
             chatLog: [],
@@ -268,9 +271,10 @@ export const usePreferencesStore = create<PreferenceState>()(
 
             generate: () => {
                 const { preferences } = get();
-                const result = recommendOutfits(preferences, catalog);
+                const result = recommendOutfits(preferences, catalog, { limit: MAX_BROWSE_RESULTS });
                 set({
                     results: result.outfits,
+                    visibleResultCount: RECOMMENDATION_PAGE_SIZE,
                     resultDiagnostics: result.diagnostics,
                     lastGeneratedAt: Date.now(),
                     hasSubmitted: true,
@@ -283,14 +287,20 @@ export const usePreferencesStore = create<PreferenceState>()(
                 });
             },
 
+            showMoreResults: () =>
+                set((state) => ({
+                    visibleResultCount: Math.min(state.visibleResultCount + RECOMMENDATION_PAGE_SIZE, state.results.length),
+                })),
+
             refreshIfGenerated: () => {
                 const { lastGeneratedAt, preferences } = get();
                 // Only refresh when the user has already seen results; otherwise
                 // editing preferences would pre-empt their explicit "generate" action.
                 if (lastGeneratedAt === null) return;
-                const result = recommendOutfits(preferences, catalog);
+                const result = recommendOutfits(preferences, catalog, { limit: MAX_BROWSE_RESULTS });
                 set({
                     results: result.outfits,
+                    visibleResultCount: RECOMMENDATION_PAGE_SIZE,
                     resultDiagnostics: result.diagnostics,
                     lastGeneratedAt: Date.now(),
                     aiReasons: {},
@@ -305,7 +315,7 @@ export const usePreferencesStore = create<PreferenceState>()(
                 // Returns null when unconfigured, in tests, offline, or when the
                 // response fails validation. Each of those is a normal outcome and
                 // simply leaves the engine's own deterministic reasons in place.
-                const ranked = await rankOutfitsWithAi(preferences, results);
+                const ranked = await rankOutfitsWithAi(preferences, results.slice(0, RECOMMENDATION_PAGE_SIZE));
 
                 if (ranked === null || ranked.size === 0) {
                     set({ aiStatus: 'local', aiReasons: {}, aiOrder: [] });
@@ -337,6 +347,7 @@ export const usePreferencesStore = create<PreferenceState>()(
                     errors: {},
                     hasSubmitted: false,
                     results: [],
+                    visibleResultCount: RECOMMENDATION_PAGE_SIZE,
                     resultDiagnostics: null,
                     lastGeneratedAt: null,
                     chatLog: [],
@@ -370,7 +381,7 @@ export const usePreferencesStore = create<PreferenceState>()(
                 // Reprice saved recommendations when the catalog changes so
                 // budget filters and totals reflect the current product listings.
                 if (catalogVersion !== catalog.version && saved.lastGeneratedAt != null) {
-                    const result = recommendOutfits(merged.preferences, catalog);
+                    const result = recommendOutfits(merged.preferences, catalog, { limit: MAX_BROWSE_RESULTS });
                     return { ...merged, results: result.outfits, resultDiagnostics: result.diagnostics };
                 }
 

@@ -1,16 +1,16 @@
 #!/usr/bin/env node
 import { execFile } from 'node:child_process';
-import { readFile, writeFile, mkdir, rm } from 'node:fs/promises';
+import { writeFile, mkdir, rm } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { promisify } from 'node:util';
 import { classifyPage, pageTitle } from './audit-page.mjs';
+import { readCatalogProducts } from './catalog-products.mjs';
 
 const execFileAsync = promisify(execFile);
 
 const here = dirname(fileURLToPath(import.meta.url));
-const catalogPath = resolve(here, '../src/data/catalog.json');
 const reportPath = resolve(here, '../../docs/product-link-audit.json');
 
 const CHROME_BIN =
@@ -95,11 +95,8 @@ async function auditOne(product) {
 
 async function main() {
     const onlyId = process.argv[2];
-    const catalog = JSON.parse(await readFile(catalogPath, 'utf8'));
-
-    const products = (catalog.products ?? []).filter((product) =>
-        onlyId ? product.id === onlyId : true,
-    );
+    const catalog = await readCatalogProducts(onlyId);
+    const { products } = catalog;
 
     profileDir = resolve(tmpdir(), `vibefit-audit-${Date.now()}`);
     await mkdir(profileDir, { recursive: true });
